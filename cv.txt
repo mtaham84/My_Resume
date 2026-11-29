@@ -1,32 +1,72 @@
 TAHA MOUSAVI
-Software Engineer | Agentic AI, Backend & Enterprise Systems
-Email: mtaha38461@gmail.com | GitHub: https://github.com/mtaham84 | LinkedIn: https://www.linkedin.com/in/taha-mousavi-875988193/
-Portfolio: https://mtaham84.github.io/My_Resume/?lang=en
+Software Engineer | Agentic AI & Backend Systems
+mtaha2005b@gmail.com
+github.com/mtaham84
+linkedin.com/in/taha-mousavi-875988193
+mtaham84.github.io/My_Resume/
 
-SUMMARY
-Computer engineering student and software engineer focused on Python/Django backend development, agentic AI, LLM integration and business systems. Experience building and deploying CRM, ERP and educational platforms.
+PROFESSIONAL SUMMARY
+Software engineer and computer engineering student building Python/Django backends, LLM-powered automation and production business applications. Experience across requirements, database design, API development, AI integration, containerized deployment and operational workflows. Open to remote software engineering projects and technical collaborations.
 
-EXPERIENCE
-Software Engineering — Client Projects
-Developed software for business workflows including CRM, scheduling, financial records, role-based access and AI analytics. Selected projects below.
-Product Engineering — Peyda | MVP development
-Worked on multi-tenant backend workflows, LLM intent qualification, semantic matching and inference-cost monitoring.
-Teaching Assistant — Fundamentals of Programming | IUST | 2024–Present
-Assist students with Python programming, debugging and practical exercises.
+ENGINEERING EXPERIENCE
+
+Software Engineering | Client Projects
+
+- Developed production CRM, ERP, restaurant and educational software, including financial workflows, role-based access, scheduling and operational reporting.
+- Designed REST APIs, relational data models, asynchronous jobs and Docker-based deployment environments using PostgreSQL, Redis, Linux and Nginx.
+Product Engineering | Peyda (MVP development)
+
+- Worked on multi-tenant social lead discovery, LLM intent qualification, semantic catalog matching, seller-reviewed response drafts and inference cost monitoring.
+Teaching Assistant | Iran University of Science and Technology
+Fundamentals of Programming | 2024 - Present
+
+- Support students with Python exercises, debugging, programming fundamentals and laboratory sessions.
 
 SELECTED PROJECTS
-BigReport — Admissions CRM & Financial ERP | https://bigreport.ir
-Implemented transaction-safe booking, installment tracking, role-based access, sales funnel reporting and Luna AI analytics.
-Peyda — Agentic AI Customer Discovery | MVP development
-LLM-based intent scoring, PostgreSQL/pgvector matching, asynchronous workers and inference-cost tracking. https://github.com/mtaham84/moshtari-yab
-CafeCRM — Restaurant Management | https://coffecrm.ir
-Conversational AI menu advisor, QR ordering, kitchen Kanban and menu analytics.
-Mr Amouzesh — Learning Management System | https://masteramoozesh.ir
-Role-based portals, course catalog, learning pathfinder, protected course materials and leads management.
+
+BigReport | Admissions CRM & Financial ERP
+Production client system | Django, PostgreSQL, LLM analytics
+https://bigreport.ir
+- Implemented a multi-stage sales pipeline, RBAC and transaction-safe scheduling with database locks to prevent overlapping bookings.
+- Built payment ledger and installment workflows, overdue-debt monitoring, consultant KPIs, Excel exports and Luna AI funnel analytics.
+Peyda | Agentic AI Customer Discovery
+MVP | Django, PostgreSQL / pgvector, async workers, Docker
+https://github.com/mtaham84/moshtari-yab
+- Developed an intent-scoring pipeline for public social content, with LLM reasoning and cosine-similarity matching against seller catalogs.
+- Worked on tenant isolation, AI-generated response drafts for seller review and per-message token/cost tracking. Repository access may be restricted.
+
+SELECTED PROJECTS (CONTINUED)
+
+CafeCRM | Restaurant & Cafe Management
+Production | AI-assisted restaurant operations
+https://coffecrm.ir
+- Implemented conversational menu recommendations, QR table ordering, kitchen Kanban, thermal receipts and A5 invoice workflows.
+- Built menu profitability analytics, RFM customer segmentation, loyalty SMS and staff payroll workflows.
+Mr Amouzesh | Learning Management System
+Production | Django, PostgreSQL, Redis, Docker
+https://masteramoozesh.ir
+- Built a guided learning Pathfinder, multi-role portals, permission-gated video/courseware and a dynamic course catalog.
+- Implemented staff lead management, browser dialing and CSV export; deployed containerized services with backup workflows.
+Self-Adaptive ML Trading System | Technical project
+
+https://github.com/mtaham84/Algorithmic_AI_and_covid_analays
+- Built Random Forest models with 20+ engineered features, chronological backtesting, periodic retraining and ATR-based risk controls; added a Tkinter analytics interface. Research project, not a claim of trading performance.
+Additional Web & Engineering Projects
+
+- Rayka Shimi Saba: responsive cosmetics brand website (raykashimisaba.com). Physio Fardis: healthcare website and technical/local SEO (physio-fardis.ir).
+- Other projects include full-stack e-commerce, Helli8 learning platform and a C++ raycasting engine.
 
 TECHNICAL SKILLS
-Python, Django, REST APIs, PostgreSQL, pgvector, Redis, Docker, Docker Compose, Nginx, Linux, Git, JavaScript, HTML/CSS, LLM workflows, RAG, NumPy, pandas, scikit-learn, C++.
+Languages: Python, JavaScript, C++, SQL, HTML/CSS
+Backend: Django, Django REST Framework, Celery, Redis, REST APIs, RBAC
+AI / ML: LLM integration, agentic workflows, RAG, pgvector, NumPy, pandas, scikit-learn, Random Forest
+Databases / DevOps: PostgreSQL, ACID transactions, indexing, Docker, Docker Compose, Linux, Nginx, Git, CI/CD
+Web: responsive UI, technical SEO, JSON-LD
 
 EDUCATION
-B.Sc. Computer Engineering — Iran University of Science and Technology (IUST) | 2023–2028 (expected)
-GPA: 18.79/20. Probability & Statistics: 20/20; Data Structures & Algorithms: 18.5/20.
+
+B.Sc. Computer Engineering | IUST
+Iran University of Science and Technology | 2023 - 2028 (expected)
+
+- GPA: 18.79/20 | Probability & Statistics: 20/20 | Data Structures & Algorithms: 18.5/20 | Fundamentals of Programming: 19/20.
+
