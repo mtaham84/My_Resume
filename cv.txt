@@ -63,6 +63,9 @@ AI / ML: LLM integration, agentic workflows, RAG, pgvector, NumPy, pandas, sciki
 Databases / DevOps: PostgreSQL, ACID transactions, indexing, Docker, Docker Compose, Linux, Nginx, Git, CI/CD
 Web: responsive UI, technical SEO, JSON-LD
 
+SOFT SKILLS & WORKING STYLE
+Analytical and mathematical thinking; algorithmic problem solving; team leadership and collaboration; ownership and follow-through; context-aware optimization; learning by doing; adaptability; clear communication and knowledge sharing; systems thinking; planning and prioritization. MBTI: ESTJ (self-reported preference).
+
 EDUCATION
 
 B.Sc. Computer Engineering | IUST

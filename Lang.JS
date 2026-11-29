@@ -34,6 +34,7 @@
 
 
     const isPersian = language === "fa";
+    document.querySelectorAll("a[data-cv-link]").forEach(link => { link.href = isPersian ? "cv-fa.html" : "cv.html"; });
     document.querySelectorAll('a[data-language-link]').forEach(function (link) {
       const url = new URL(link.getAttribute('href'), window.location.href);
       url.searchParams.set('lang', language);
