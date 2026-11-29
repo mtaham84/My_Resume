@@ -16,18 +16,7 @@
 
     const requested = new URLSearchParams(window.location.search).get("lang");
     if (requested === "en" || requested === "fa") return requested;
-    let savedLanguage;
-    try { savedLanguage = localStorage.getItem(STORAGE_KEY); } catch (_) {}
-
-
-    if (savedLanguage === "fa" ||
-        savedLanguage === "en") {
-
-      return savedLanguage;
-
-    }
-
-
+    // Bare links always open in English; internal navigation carries lang explicitly.
     return "en";
 
   }
