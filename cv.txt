@@ -1,0 +1,32 @@
+TAHA MOUSAVI
+Software Engineer | Agentic AI, Backend & Enterprise Systems
+Email: mtaha38461@gmail.com | GitHub: https://github.com/mtaham84 | LinkedIn: https://www.linkedin.com/in/taha-mousavi-875988193/
+Portfolio: https://mtaham84.github.io/My_Resume/?lang=en
+
+SUMMARY
+Computer engineering student and software engineer focused on Python/Django backend development, agentic AI, LLM integration and business systems. Experience building and deploying CRM, ERP and educational platforms.
+
+EXPERIENCE
+Software Engineering — Client Projects
+Developed software for business workflows including CRM, scheduling, financial records, role-based access and AI analytics. Selected projects below.
+Product Engineering — Peyda | MVP development
+Worked on multi-tenant backend workflows, LLM intent qualification, semantic matching and inference-cost monitoring.
+Teaching Assistant — Fundamentals of Programming | IUST | 2024–Present
+Assist students with Python programming, debugging and practical exercises.
+
+SELECTED PROJECTS
+BigReport — Admissions CRM & Financial ERP | https://bigreport.ir
+Implemented transaction-safe booking, installment tracking, role-based access, sales funnel reporting and Luna AI analytics.
+Peyda — Agentic AI Customer Discovery | MVP development
+LLM-based intent scoring, PostgreSQL/pgvector matching, asynchronous workers and inference-cost tracking. https://github.com/mtaham84/moshtari-yab
+CafeCRM — Restaurant Management | https://coffecrm.ir
+Conversational AI menu advisor, QR ordering, kitchen Kanban and menu analytics.
+Mr Amouzesh — Learning Management System | https://masteramoozesh.ir
+Role-based portals, course catalog, learning pathfinder, protected course materials and leads management.
+
+TECHNICAL SKILLS
+Python, Django, REST APIs, PostgreSQL, pgvector, Redis, Docker, Docker Compose, Nginx, Linux, Git, JavaScript, HTML/CSS, LLM workflows, RAG, NumPy, pandas, scikit-learn, C++.
+
+EDUCATION
+B.Sc. Computer Engineering — Iran University of Science and Technology (IUST) | 2023–2028 (expected)
+GPA: 18.79/20. Probability & Statistics: 20/20; Data Structures & Algorithms: 18.5/20.

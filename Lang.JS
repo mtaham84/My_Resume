@@ -14,8 +14,10 @@
 
   function getLanguage() {
 
-    const savedLanguage =
-      localStorage.getItem(STORAGE_KEY);
+    const requested = new URLSearchParams(window.location.search).get("lang");
+    if (requested === "en" || requested === "fa") return requested;
+    let savedLanguage;
+    try { savedLanguage = localStorage.getItem(STORAGE_KEY); } catch (_) {}
 
 
     if (savedLanguage === "fa" ||
@@ -26,7 +28,7 @@
     }
 
 
-    return "fa";
+    return "en";
 
   }
 
@@ -42,8 +44,12 @@
     }
 
 
-    const isPersian =
-      language === "fa";
+    const isPersian = language === "fa";
+    document.querySelectorAll('a[data-language-link]').forEach(function (link) {
+      const url = new URL(link.getAttribute('href'), window.location.href);
+      url.searchParams.set('lang', language);
+      link.href = url.href;
+    });
 
 
     const html =
@@ -230,10 +236,7 @@
 
     // Save selected language
 
-    localStorage.setItem(
-      STORAGE_KEY,
-      language
-    );
+    try { localStorage.setItem(STORAGE_KEY, language); } catch (_) {}
 
 
     window.__currentLanguage =
@@ -267,9 +270,10 @@
               window.scrollY;
 
 
-            applyLanguage(
-              selectedLanguage
-            );
+            applyLanguage(selectedLanguage);
+            const url = new URL(window.location.href);
+            url.searchParams.set("lang", selectedLanguage);
+            history.replaceState(null, "", url);
 
 
             window.scrollTo(
