@@ -71,5 +71,5 @@ EDUCATION
 B.Sc. Computer Engineering | IUST
 Iran University of Science and Technology | 2023 - 2028 (expected)
 
-- GPA: 18.79/20 | Probability & Statistics: 20/20 | Data Structures & Algorithms: 18.5/20 | Fundamentals of Programming: 19/20.
+- GPA: 18.79/20 | Probability & Statistics: 20/20 | Calculus I: 19.5/20 | Calculus II: 18/20 | Theory of Languages & Automata: 19/20 | Data Structures & Algorithms: 18.5/20 | Fundamentals of Programming: 19/20.
 
