@@ -36,8 +36,8 @@
   </ul>
   <div class="navbar-controls">
     <div class="lang-toggle" role="group" aria-label="Language">
-      <button type="button" data-lang="en">EN</button>
-      <button type="button" data-lang="fa" class="is-active">FA</button>
+      <button type="button" data-lang="en" class="is-active">EN</button>
+      <button type="button" data-lang="fa">FA</button>
     </div>
     <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -51,25 +51,32 @@
   <p style="text-align:center;color:var(--ink-soft);margin-bottom:40px;font-size:1.1rem;" data-en="Fill in a few details about your business and project, or reach me directly through any of the channels below." data-fa="چند نکته درباره کسب‌وکار و پروژه‌تان بنویسید، یا مستقیماً از طریق هر یک از کانال‌های زیر با من در ارتباط باشید.">Fill in a few details about your business and project, or reach me directly through any of the channels below.</p>
 
   <!-- ================= LEAD-GENERATION FORM ================= -->
-  <form class="lead-form" id="project-request-form">
+  <form class="lead-form" id="project-request-form" action="https://formsubmit.co/mtaha2005b@gmail.com" method="POST">
+    <input type="hidden" name="_subject" value="New project inquiry | Portfolio">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_url" value="https://mtaham84.github.io/My_Resume/contact.html">
+    <input type="hidden" name="_next" value="https://mtaham84.github.io/My_Resume/contact.html?submitted=1">
+    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
 
     <div>
       <label for="lf-name" data-en="Name" data-fa="نام">Name</label>
       <input type="text" id="lf-name" name="name" required
              data-en-placeholder="Your name" data-fa-placeholder="نام شما"
-             placeholder="نام شما">
+             placeholder="Your name">
     </div>
 
     <div>
       <label for="lf-business" data-en="Business Name" data-fa="نام کسب‌وکار">Business Name</label>
       <input type="text" id="lf-business" name="business"
              data-en-placeholder="Your business name" data-fa-placeholder="نام کسب‌وکار شما"
-             placeholder="نام کسب‌وکار شما">
+             placeholder="Your business name">
     </div>
 
     <div>
       <label for="lf-type" data-en="Project Type" data-fa="نوع پروژه">Project Type</label>
       <select id="lf-type" name="project_type">
+        <option value="AI agents and automation" data-en="AI Agents / Automation" data-fa="ایجنت هوش مصنوعی / اتوماسیون">AI Agents / Automation</option>
+        <option value="Hiring or partnership" data-en="Hiring / Partnership" data-fa="استخدام / همکاری">Hiring / Partnership</option>
         <option data-en="Online Store" data-fa="فروشگاه اینترنتی">Online Store</option>
         <option data-en="Corporate Website" data-fa="وب‌سایت شرکتی">Corporate Website</option>
         <option data-en="Service Website" data-fa="سایت خدماتی">Service Website</option>
@@ -84,14 +91,19 @@
       <label for="lf-budget" data-en="Approximate Budget" data-fa="بودجه تقریبی">Approximate Budget</label>
       <input type="text" id="lf-budget" name="budget"
              data-en-placeholder="Optional" data-fa-placeholder="اختیاری"
-             placeholder="اختیاری">
+             placeholder="Optional">
     </div>
 
     <div>
-      <label for="lf-phone" data-en="Phone / Contact Method" data-fa="شماره تماس / راه ارتباطی">Phone / Contact Method</label>
-      <input type="text" id="lf-phone" name="phone" required
+      <label for="lf-email" data-en="Email Address" data-fa="آدرس ایمیل">Email Address</label>
+      <input type="email" id="lf-email" name="email" required autocomplete="email" maxlength="254"
+             data-en-placeholder="you@example.com" data-fa-placeholder="ایمیل شما" placeholder="you@example.com">
+    </div>
+    <div>
+      <label for="lf-phone" data-en="Phone / Contact Method (optional)" data-fa="شماره تماس / راه ارتباطی (اختیاری)">Phone / Contact Method (optional)</label>
+      <input type="text" id="lf-phone" name="phone"
              data-en-placeholder="Phone, Telegram, or WhatsApp" data-fa-placeholder="شماره تماس، تلگرام یا واتس‌اپ"
-             placeholder="شماره تماس، تلگرام یا واتس‌اپ">
+             placeholder="Phone, Telegram, or WhatsApp">
     </div>
 
     <div class="field-full">
@@ -99,7 +111,7 @@
       <textarea id="lf-details" name="details" required
                 data-en-placeholder="Tell me a bit about what you need"
                 data-fa-placeholder="کمی درباره نیاز خود توضیح دهید"
-                placeholder="کمی درباره نیاز خود توضیح دهید"></textarea>
+                placeholder="Tell me a bit about what you need"></textarea>
     </div>
 
     <button type="submit" class="btn-primary" data-en="Request a Consultation" data-fa="درخواست مشاوره پروژه">Request a Consultation</button>
@@ -107,8 +119,11 @@
   </form>
 
   <p id="lead-form-note" style="text-align:center;color:var(--ink-muted);font-size:13px;margin-bottom:48px;"
-     data-en="Submitting opens your email app with the details pre-filled, ready to send to me."
-     data-fa="با ارسال فرم، اپلیکیشن ایمیل شما با جزئیات پرشده باز می‌شود تا برایم ارسال کنید.">Submitting opens your email app with the details pre-filled, ready to send to me.</p>
+     data-en="Your inquiry will be sent through FormSubmit to my email. Please do not include confidential information. You may be asked to complete a spam check."
+     data-fa="درخواست شما از طریق FormSubmit به ایمیل من ارسال می‌شود. لطفاً اطلاعات محرمانه وارد نکنید. ممکن است بررسی ضد هرزنامه نمایش داده شود.">Your inquiry will be sent through FormSubmit to my email. Please do not include confidential information. You may be asked to complete a spam check.</p>
+  <p id="submission-status" role="status" hidden style="text-align:center;margin:0 auto 32px;color:var(--ink-soft);"
+     data-en="Your form submission has returned. Thank you for your interest!"
+     data-fa="فرایند ارسال فرم پایان یافت. از توجه شما سپاسگزارم!">Your form submission has returned. Thank you for your interest!</p>
 
   <div class="contact-info">
     <!-- Email -->
@@ -116,7 +131,7 @@
       <span class="contact-card-icon"><i class="fas fa-envelope"></i></span>
       <div class="contact-card-label" data-en="Email" data-fa="ایمیل">Email</div>
       <div class="contact-card-value">
-        <a href="mailto:mtaha38461@gmail.com">mtaha38461@gmail.com</a>
+        <a href="mailto:mtaha2005b@gmail.com">mtaha2005b@gmail.com</a>
       </div>
     </div>
 
@@ -158,54 +173,9 @@
 <script>
 (function () {
   "use strict";
-  var form = document.getElementById("project-request-form");
-  if (!form) return;
-
-  form.addEventListener("submit", function (e) {
-    e.preventDefault();
-
-    var isFa = (window.getSiteLang ? window.getSiteLang() : "fa") === "fa";
-    var data = new FormData(form);
-    var name = (data.get("name") || "").toString().trim();
-    var business = (data.get("business") || "").toString().trim();
-    var type = (data.get("project_type") || "").toString().trim();
-    var budget = (data.get("budget") || "").toString().trim();
-    var phone = (data.get("phone") || "").toString().trim();
-    var details = (data.get("details") || "").toString().trim();
-
-    var subject = isFa
-      ? "درخواست پروژه از " + (name || "وب‌سایت")
-      : "Project Request from " + (name || "website");
-
-    var lines = isFa
-      ? [
-          "نام: " + name,
-          "نام کسب‌وکار: " + (business || "-"),
-          "نوع پروژه: " + type,
-          "بودجه تقریبی: " + (budget || "-"),
-          "شماره تماس / راه ارتباطی: " + phone,
-          "",
-          "توضیحات پروژه:",
-          details
-        ]
-      : [
-          "Name: " + name,
-          "Business Name: " + (business || "-"),
-          "Project Type: " + type,
-          "Approximate Budget: " + (budget || "-"),
-          "Phone / Contact Method: " + phone,
-          "",
-          "Project Description:",
-          details
-        ];
-
-    var body = lines.join("\n");
-
-    window.location.href =
-      "mailto:mtaha38461@gmail.com" +
-      "?subject=" + encodeURIComponent(subject) +
-      "&body=" + encodeURIComponent(body);
-  });
+  if (new URLSearchParams(window.location.search).get("submitted") === "1") {
+    document.getElementById("submission-status").hidden = false;
+  }
 })();
 </script>
 </body>
