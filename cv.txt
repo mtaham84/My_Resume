@@ -12,7 +12,7 @@ ENGINEERING EXPERIENCE
 
 Software Engineering | Client Projects
 
-- Developed production CRM, ERP, restaurant and educational software, including financial workflows, role-based access, scheduling and operational reporting.
+- Developed production CRM, ERP, restaurant and educational software, including financial workflows, scheduling and operational reporting.
 - Designed REST APIs, relational data models, asynchronous jobs and Docker-based deployment environments using PostgreSQL, Redis, Linux and Nginx.
 Product Engineering | Peyda (MVP development)
 
@@ -25,11 +25,13 @@ Fundamentals of Programming | 2024 - Present
 SELECTED PROJECTS
 
 BigReport | Admissions CRM & Financial ERP
+Purpose: manage admissions from first contact through consultation and enrollment. Sales pipeline, appointment coordination, installments, payment records and overdue-debt tracking are combined with consultant KPIs and Luna AI funnel reporting.
 Production client system | Django, PostgreSQL, LLM analytics
 https://bigreport.ir
-- Implemented a multi-stage sales pipeline, RBAC and transaction-safe scheduling with database locks to prevent overlapping bookings.
+- Implemented a multi-stage sales pipeline and transaction-safe scheduling with database locks to prevent overlapping bookings.
 - Built payment ledger and installment workflows, overdue-debt monitoring, consultant KPIs, Excel exports and Luna AI funnel analytics.
 Peyda | Agentic AI Customer Discovery
+Early-stage MVP: collects public content from X, Telegram and Instagram. Separate collection, Need Engine analysis and synchronization processes produce opportunities with source evidence, LLM intent scores, pgvector catalog matches, response drafts and per-message cost tracking.
 MVP | Django, PostgreSQL / pgvector, async workers, Docker
 https://github.com/mtaham84/moshtari-yab
 - Developed an intent-scoring pipeline for public social content, with LLM reasoning and cosine-similarity matching against seller catalogs.
@@ -38,16 +40,19 @@ https://github.com/mtaham84/moshtari-yab
 SELECTED PROJECTS (CONTINUED)
 
 CafeCRM | Restaurant & Cafe Management
+Connects QR table orders to preparation workflows and menu recommendations. The repository also documents Excel dataset extraction for restaurants and gaming venues and a separate StandardScaler, KMeans and PCA clustering pipeline.
 Production | AI-assisted restaurant operations
 https://coffecrm.ir
 - Implemented conversational menu recommendations, QR table ordering, kitchen Kanban, thermal receipts and A5 invoice workflows.
 - Built menu profitability analytics, RFM customer segmentation, loyalty SMS and staff payroll workflows.
 Mr Amouzesh | Learning Management System
+Database-backed course catalog, grade and subject filters, demo lessons, handout uploads and free-course enrollment. The repository README lists automated payments and third-party secure streaming as incomplete.
 Production | Django, PostgreSQL, Redis, Docker
 https://masteramoozesh.ir
-- Built a guided learning Pathfinder, multi-role portals, permission-gated video/courseware and a dynamic course catalog.
+- Built a guided learning Pathfinder, multi-role portals, course lessons and handouts and a dynamic course catalog.
 - Implemented staff lead management, browser dialing and CSV export; deployed containerized services with backup workflows.
 Self-Adaptive ML Trading System | Technical project
+Random Forest with 150 trees and depth 10 predicts next-day direction. Features include RSI, MACD, returns and volatility; retraining every 3–5 trading days and chronological backtesting model changing market conditions. Experimental work, not proof of live profits.
 
 https://github.com/mtaham84/Algorithmic_AI_and_covid_analays
 - Built Random Forest models with 20+ engineered features, chronological backtesting, periodic retraining and ATR-based risk controls; added a Tkinter analytics interface. Research project, not a claim of trading performance.
@@ -58,7 +63,7 @@ Additional Web & Engineering Projects
 
 TECHNICAL SKILLS
 Languages: Python, JavaScript, C++, SQL, HTML/CSS
-Backend: Django, Django REST Framework, Celery, Redis, REST APIs, RBAC
+Backend: Django, Django REST Framework, Celery, Redis, REST APIs
 AI / ML: LLM integration, agentic workflows, RAG, pgvector, NumPy, pandas, scikit-learn, Random Forest
 Databases / DevOps: PostgreSQL, ACID transactions, indexing, Docker, Docker Compose, Linux, Nginx, Git, CI/CD
 Web: responsive UI, technical SEO, JSON-LD
