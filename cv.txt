@@ -1,12 +1,12 @@
 TAHA MOUSAVI
-Software Engineer | Agentic AI & Backend Systems
+Software Engineer | Python & Django Backend | Agentic AI & LLM Systems
 mtaha2005b@gmail.com
 github.com/mtaham84
 linkedin.com/in/taha-mousavi-875988193
 mtaham84.github.io/My_Resume/
 
 PROFESSIONAL SUMMARY
-Software engineer and computer engineering student building Python/Django backends, LLM-powered automation and production business applications. Experience across requirements, database design, API development, AI integration, containerized deployment and operational workflows. Open to remote software engineering projects and technical collaborations.
+Software engineer and computer engineering student with hands-on experience building Python/Django backends, AI-powered applications and business automation systems. My focus is backend architecture, relational data modeling, asynchronous processing, REST APIs and agentic AI workflows. I approach engineering through analytical thinking, problem decomposition, testing and context-aware optimization. Open to international remote engineering opportunities and startup collaborations.
 
 ENGINEERING EXPERIENCE
 
@@ -15,12 +15,22 @@ Software Engineering | Client Projects
 - Developed production CRM, ERP, restaurant and educational software, including financial workflows, scheduling and operational reporting.
 - Designed REST APIs, relational data models, asynchronous jobs and Docker-based deployment environments using PostgreSQL, Redis, Linux and Nginx.
 Product Engineering | Peyda (MVP development)
+September 2026 – Present
 
 - Worked on multi-tenant social lead discovery, LLM intent qualification, semantic catalog matching, seller-reviewed response drafts and inference cost monitoring.
 Teaching Assistant | Iran University of Science and Technology
 Fundamentals of Programming | 2024 - Present
 
 - Support students with Python exercises, debugging, programming fundamentals and laboratory sessions.
+
+TECHNICAL SKILLS
+Languages: Python, JavaScript, C++, SQL, HTML/CSS
+Backend: Django, Django REST Framework, Celery, Redis, REST APIs
+AI / ML: LLM integration, agentic workflows, RAG, pgvector, NumPy, pandas, scikit-learn, Random Forest
+Databases / DevOps: PostgreSQL, ACID transactions, indexing, Docker, Docker Compose, Linux, Nginx, Git, CI/CD
+Web: responsive UI, technical SEO, JSON-LD
+
+Testing & CI: pytest, pytest-django, pytest-asyncio, Pydantic, Ruff, GitHub Actions
 
 SELECTED PROJECTS
 
@@ -31,6 +41,7 @@ https://bigreport.ir
 - Implemented a multi-stage sales pipeline and transaction-safe scheduling with database locks to prevent overlapping bookings.
 - Built payment ledger and installment workflows, overdue-debt monitoring, consultant KPIs, Excel exports and Luna AI funnel analytics.
 Peyda | Agentic AI Customer Discovery
+Tracks token usage and estimates per-message LLM inference costs in USD using model pricing, then converts the estimate into local currency at the daily exchange rate for the local dashboard.
 Early-stage MVP: collects public content from X, Telegram and Instagram. Separate collection, Need Engine analysis and synchronization processes produce opportunities with source evidence, LLM intent scores, pgvector catalog matches, response drafts and per-message cost tracking.
 MVP | Django, PostgreSQL / pgvector, async workers, Docker
 https://github.com/mtaham84/moshtari-yab
@@ -59,17 +70,7 @@ https://github.com/mtaham84/Algorithmic_AI_and_covid_analays
 Additional Web & Engineering Projects
 
 - Rayka Shimi Saba: responsive cosmetics brand website (raykashimisaba.com). Physio Fardis: healthcare website and technical/local SEO (physio-fardis.ir).
-- Other projects include full-stack e-commerce, Helli8 learning platform and a C++ raycasting engine.
-
-TECHNICAL SKILLS
-Languages: Python, JavaScript, C++, SQL, HTML/CSS
-Backend: Django, Django REST Framework, Celery, Redis, REST APIs
-AI / ML: LLM integration, agentic workflows, RAG, pgvector, NumPy, pandas, scikit-learn, Random Forest
-Databases / DevOps: PostgreSQL, ACID transactions, indexing, Docker, Docker Compose, Linux, Nginx, Git, CI/CD
-Web: responsive UI, technical SEO, JSON-LD
-
-SOFT SKILLS & WORKING STYLE
-Analytical and mathematical thinking; algorithmic problem solving; team leadership and collaboration; ownership and follow-through; context-aware optimization; learning by doing; adaptability; clear communication and knowledge sharing; systems thinking; planning and prioritization. MBTI: ESTJ (self-reported preference).
+- Other projects include full-stack e-commerce, Helli8 learning platform and a C raycasting engine (Raylib).
 
 EDUCATION
 
@@ -78,3 +79,6 @@ Iran University of Science and Technology | 2023 - 2028 (expected)
 
 - GPA: 18.79/20 | Probability & Statistics: 20/20 | Calculus I: 19.5/20 | Calculus II: 18/20 | Theory of Languages & Automata: 19/20 | Data Structures & Algorithms: 18.5/20 | Fundamentals of Programming: 19/20.
 
+
+SOFT SKILLS & WORKING STYLE
+Analytical and mathematical thinking; algorithmic problem solving; team leadership and collaboration; ownership and follow-through; context-aware optimization; learning by doing; adaptability; clear communication and knowledge sharing; systems thinking; planning and prioritization.
