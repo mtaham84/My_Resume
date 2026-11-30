@@ -24,7 +24,7 @@ Fundamentals of Programming | 2024 - Present
 - Support students with Python exercises, debugging, programming fundamentals and laboratory sessions.
 
 TECHNICAL SKILLS
-Languages: Python, JavaScript, C++, SQL, HTML/CSS
+Languages: Python, SQL, JavaScript, C, C++, HTML/CSS
 Backend: Django, Django REST Framework, Celery, Redis, REST APIs
 AI / ML: LLM integration, agentic workflows, RAG, pgvector, NumPy, pandas, scikit-learn, Random Forest
 Databases / DevOps: PostgreSQL, ACID transactions, indexing, Docker, Docker Compose, Linux, Nginx, Git, CI/CD

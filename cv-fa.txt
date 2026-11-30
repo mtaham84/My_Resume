@@ -15,7 +15,7 @@ mtaha2005b@gmail.com | github.com/mtaham84 | linkedin.com/in/taha-mousavi-875988
 کمک به دانشجویان در تمرین‌های پایتون، رفع خطا، مفاهیم مبانی برنامه‌نویسی و جلسات آزمایشگاهی.
 
 مهارت‌های فنی
-زبان‌ها: Python، JavaScript، C++، SQL، HTML/CSS
+زبان‌ها: Python، SQL، JavaScript، C، C++، HTML/CSS
 بک‌اند: Django، Django REST Framework، Celery، Redis، REST API
 هوش مصنوعی: LLM، Agentic AI، RAG، pgvector، NumPy، pandas، scikit-learn، Random Forest
 پایگاه داده و زیرساخت: PostgreSQL، ACID، Docker، Docker Compose، Linux، Nginx، Git، CI/CD
