@@ -34,6 +34,8 @@ Web: responsive UI, technical SEO, JSON-LD
 
 Testing & CI: pytest, pytest-django, pytest-asyncio, Pydantic, Ruff, GitHub Actions
 
+Project-based frontend: React, TypeScript, Vite, Tailwind CSS, Three.js, Canvas. Serverless: Cloudflare Workers, R2.
+
 SELECTED PROJECTS
 
 BigReport | Admissions CRM & Financial ERP
@@ -73,6 +75,32 @@ Additional Web & Engineering Projects
 
 - Rayka Shimi Saba: responsive cosmetics brand website (raykashimisaba.com). Physio Fardis: healthcare website and technical/local SEO (physio-fardis.ir).
 - Other projects include full-stack e-commerce, Helli8 learning platform and a C raycasting engine (Raylib).
+
+ADDITIONAL WEB, BACKEND & RESEARCH PROJECTS
+Paydar — Business & Academy Website
+React, TypeScript, Vite, Tailwind CSS, Canvas
+Component-based Persian website for business consulting and academy programs. Includes service and cooperation-model selection, consultation sections, persistent light/dark and business themes, and canvas-based theme transitions with reduced-motion handling.
+
+Izadi Academy — Legal Services & Consultation Platform
+Python, Django, HTML/CSS, JavaScript, Technical SEO
+Database-driven legal practice pages and course catalog, consultation booking, preliminary case evaluation with tracking codes, contact APIs and a dedicated lawyer panel. Includes location- and service-specific landing pages, sitemap.xml, robots.txt and llms.txt.
+
+Paye Academy — Educational Consulting Platform
+Django, DRF, PostgreSQL, Redis, JWT, Docker
+Student and consultant workflows with consultant applications, review states, consultation plans and study-report scheduling. The documented daily reporting command queues completed study sessions and records each timer once; repository includes a Django REST backend and container configuration.
+
+A–Z — Agentic Solutions & Digital Marketing Website
+React, TypeScript, Vite, Tailwind CSS, Three.js
+Interactive marketing site with a 3D Rubik's cube, brand film, visual attract-to-AI-to-ERP workflow, agentic/ERP simulator, ROI and CAC/LTV calculator and consultation modal. The simulator is a frontend demonstration, not evidence of a deployed autonomous backend.
+
+Market Signals — Multi-Asset Research Dashboard
+JavaScript, Cloudflare Workers, R2, REST APIs, Time-series analysis
+Research dashboard for BTC, ETH, gold, silver, copper and WTI across multiple timeframes. Worker APIs retrieve Hyperliquid/TradeXYZ candles, run strategy ensembles, backtests and paper-trade tracking, and persist records in R2. No verified profitability or live execution is claimed.
+
+FinAI — Personal Financial OS (MVP Foundation)
+Python, Django, PostgreSQL, Argon2, Docker
+Django foundation with financial account, asset, liability and goal models, deterministic net-worth and investable-capital calculations, expense analytics, tested financial logic, provider interfaces and AI tool wrappers. Uses demo data; banking, real trades and LLM integrations are not implemented.
+
 
 EDUCATION
 
