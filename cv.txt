@@ -78,6 +78,7 @@ Additional Web & Engineering Projects
 
 ADDITIONAL WEB, BACKEND & RESEARCH PROJECTS
 Paydar — Business & Academy Website
+https://paydaracademy.com/
 React, TypeScript, Vite, Tailwind CSS, Canvas
 Component-based Persian website for business consulting and academy programs. Includes service and cooperation-model selection, consultation sections, persistent light/dark and business themes, and canvas-based theme transitions with reduced-motion handling.
 
@@ -90,6 +91,7 @@ Django, DRF, PostgreSQL, Redis, JWT, Docker
 Student and consultant workflows with consultant applications, review states, consultation plans and study-report scheduling. The documented daily reporting command queues completed study sessions and records each timer once; repository includes a Django REST backend and container configuration.
 
 A–Z — Agentic Solutions & Digital Marketing Website
+https://a-z.business/
 React, TypeScript, Vite, Tailwind CSS, Three.js
 Interactive marketing site with a 3D Rubik's cube, brand film, visual attract-to-AI-to-ERP workflow, agentic/ERP simulator, ROI and CAC/LTV calculator and consultation modal. The simulator is a frontend demonstration, not evidence of a deployed autonomous backend.
 
