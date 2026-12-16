@@ -62,7 +62,8 @@ Random Forest · مهندسی ویژگی · بک‌تست | https://github.com/m
 React · TypeScript · Vite · Tailwind CSS · Canvas | https://academypaydar.com
 وب‌سایت فارسی کامپوننت‌محور برای معرفی خدمات مشاوره کسب‌وکار و برنامه‌های آکادمی؛ شامل انتخاب مدل همکاری، بخش مشاوره، تم روشن و تیره و تم‌های کسب‌وکار با ذخیره محلی و انیمیشن تغییر تم مبتنی بر Canvas با رعایت تنظیم کاهش حرکت.
 
-آکادمی ایزدی — سامانه خدمات حقوقی و مشاوره
+مؤسسه حقوقی جعفر ایزدی — izadilawyer.ir
+جعفر ایزدی، وکیل پایه یک دادگستری و مشاور حقوقی دات‌وان، با سابقه مشاوره به بانک سپه و بانک ایران‌زمین.
 Python · Django · HTML/CSS · JavaScript · سئوی فنی
 صفحات خدمات حقوقی و کاتالوگ دوره متصل به پایگاه داده، رزرو مشاوره، ارزیابی اولیه پرونده با کد پیگیری، APIهای تماس و پنل اختصاصی وکیل؛ همراه با صفحات فرود خدمت و شهر، sitemap.xml، robots.txt و llms.txt.
 
@@ -93,23 +94,23 @@ C++ | https://github.com/mtaham84/Chess
 شطرنج دونفره کنسولی با C++: اعتبارسنجی کامل حرکت مهره‌ها، مدیریت نوبت، امتیازگیری از زدن مهره‌ها و تشخیص پایان بازی روی صفحه ۸×۸.
 
 Space Shooter — پروژه پایانی برنامه‌سازی پیشرفته
-C#, .NET 8, SQLite | https://github.com/mtaham84/AP_Final
+C#, .NET 8, Windows Forms, GDI+, SQLite | https://github.com/mtaham84/AP_Final
 بازی دوبعدی Space Shooter با C# و .NET 8، رابط Windows Forms و رندر GDI+: ده موج با سختی فزاینده، چهار نوع دشمن، Power-up، فروشگاه درون‌بازی و ذخیره پایدار سکه، رکورد و آیتم‌ها در SQLite؛ با معماری شی‌گرا و الگوهای Factory و Observer.
 
 نظریه زبان‌ها و ماشین‌ها — ماشین تورینگ و اتوماتای سلولی
-Python, Pygame | https://github.com/mtaham84/TLA_Project
+Python, NumPy, SciPy, Pygame | https://github.com/mtaham84/TLA_Project
 پروژه درس نظریه زبان‌ها و ماشین‌ها در دانشگاه علم و صنعت با Python: شبیه‌ساز ماشین تورینگ با نوار دوطرفه، جمع و ضرب یونری و بررسی مسئله Busy Beaver، به‌همراه اتوماتای سلولی Game of Life و Langton's Ant با نمایشگر Pygame و ساخت گیت‌های منطقی در Game of Life.
 
 بک‌تستر سهام — نخستین پروژه داده مالی
-Python, pandas | https://github.com/mtaham84/startML_Pandas
+Python, pandas, Matplotlib, Seaborn | https://github.com/mtaham84/startML_Pandas
 نخستین پروژه تحلیل داده مالی: بک‌تستر سهام با Python و pandas و Matplotlib و Seaborn؛ سیگنال‌های RSI و میانگین متحرک، بهینه‌سازی دوره میانگین متحرک (۴۰ تا ۱۵۰)، رصد نرخ برد و سرمایه با سود مرکب و نمودارها.
 
 تایم‌وایب — پایلوت هم‌مسیر و فعالیت دانشجویی
-TypeScript, Vite, Cloudflare, Playwright
+React, TypeScript, Hono, Cloudflare D1, Vitest, Playwright
 وب‌اپ پایلوت محدود برای دانشجویان تأییدشده علم و صنعت: کشف هم‌دانشگاهی و هم‌مسیر، مسیریابی متروی تهران و کرج با ۱۴۸ ایستگاه و فعالیت‌های گروهی، با حساب تأییدشده، گفتگوی اعضا، مدیریت و نصب PWA؛ فرانت‌اند TypeScript و Vite روی Cloudflare با تست‌های Playwright.
 
 موتور RayCaster با زبان C و Raylib
-C | https://github.com/mtaham84/My-Raycaster-Launch
+C, raylib, GCC, Make | https://github.com/mtaham84/My-Raycaster-Launch
 پروژه گرافیکی زبان C با Raylib، الگوریتم DDA raycasting، تبدیل نقشه دوبعدی به نمای سه‌بعدی، ویرایشگر زنده نقشه، مینی‌مپ و ذخیره و بارگذاری نقشه.
 
 در حال کار روی
@@ -124,38 +125,25 @@ C | https://github.com/mtaham84/My-Raycaster-Launch
 احتمال و آمار ۲۰/۲۰ | ریاضی عمومی ۱: ۱۹٫۵/۲۰ | مبانی برنامه‌نویسی ۱۹/۲۰ | ساختمان داده و الگوریتم‌ها ۱۸٫۵/۲۰
 
 کاربرد تکنولوژی‌ها در پروژه‌ها
-- Python: زبان اصلی بک‌اندهای Django، پایپ‌لاین‌های هوش مصنوعی، کراولرها و اسکریپت‌های داده. [پروژه‌ها: BigReport, Peyda, CafeCRM, Mr Amouzesh, Paye Academy, FinAI, Izadi Academy]
-- Django: فریم‌ورک وب برای سامانه‌های CRM/ERP، LMS، رستوران و مشاوره: مدل‌ها، پنل مدیریت، احراز هویت و قالب‌ها. [پروژه‌ها: BigReport, Peyda, CafeCRM, Mr Amouzesh, Paye Academy, FinAI, Izadi Academy, Physio Fardis, e-commerce]
-- Django REST Framework: لایهٔ API با سریالایزر و دسترسی‌ها برای فرانت‌اند جدا. [پروژه‌ها: Paye Academy]
-- REST APIs & JWT: APIهای احراز هویت‌شده با SimpleJWT، لیست مجاز CORS و ورود با کد یک‌بارمصرف. [پروژه‌ها: Paye Academy, e-commerce (OTP)]
-- PostgreSQL: دیتابیس رابطه‌ای اصلی: دفترهای مالی، پذیرش، مشاوره و داده‌های مالی با تراکنش‌های ACID. [پروژه‌ها: BigReport, Peyda, Mr Amouzesh, Paye Academy, FinAI]
-- pgvector: جست‌وجوی شباهت برداری داخل PostgreSQL برای تطبیق نیت خرید با کاتالوگ فروشنده. [پروژه‌ها: Peyda]
-- Redis: کش و سشن‌های سریع؛ لایهٔ کش/بروکر در استک‌های Production. [پروژه‌ها: Paye Academy, Peyda, CafeCRM, Mr Amouzesh]
-- Celery: تسک‌های پس‌زمینهٔ ناهمگام: کراولینگ، تحلیل و اطلاع‌رسانی. [پروژه‌ها: Peyda, CafeCRM]
-- LLM & Agentic Workflows: استخراج نیت خرید، امتیازدهی لید، پیش‌نویس پاسخ و ردیابی هزینهٔ استنتاج مدل. [پروژه‌ها: Peyda, BigReport (Luna AI), CafeCRM (menu advisor)]
-- RAG & Prompt Engineering: پرامپت‌های مبتنی بر بازیابی و خروجی ساخت‌یافته برای دستیارهای هوش مصنوعی. [پروژه‌ها: Peyda, CafeCRM]
-- pandas: پاک‌سازی و تحلیل داده‌های بازار و سهام. [پروژه‌ها: ML Trading, startML_Pandas]
-- NumPy: محاسبات عددی زیر کدهای یادگیری ماشین و تحلیل سیگنال. [پروژه‌ها: ML Trading]
-- scikit-learn: مدل‌های کلاسیک یادگیری ماشین مثل Random Forest و مهندسی ویژگی روی دادهٔ بازار. [پروژه‌ها: ML Trading]
-- ML / DL / RL: در حال کار روی یادگیری عمیق و یادگیری تقویتی، فراتر از ML کلاسیک. [پروژه‌ها: Currently exploring]
-- React: فرانت‌اندهای کامپوننتی سایت‌های بازاریابی و آکادمی. [پروژه‌ها: Paydar, A–Z]
-- TypeScript: کد تایپ‌دار فرانت‌اند و ماژول‌های داده. [پروژه‌ها: Paydar, A–Z, TimeVibe]
-- Vite: سرور توسعه و بیلد Production اپ‌های React. [پروژه‌ها: Paydar, A–Z, TimeVibe]
-- Tailwind CSS: استایل‌دهی Utility-first با پشتیبانی RTL و تم‌ها. [پروژه‌ها: Paydar, A–Z]
-- Three.js / Canvas: کامپوننت مکعب روبیک با WebGL؛ انیمیشن‌های ذره‌ای و تم با Canvas. [پروژه‌ها: A–Z (Three.js), Paydar (Canvas)]
-- HTML5 / CSS3 / JavaScript: فرانت‌اندهای سروررندر و وانیلا، داشبوردها، جریان‌های AJAX و تجربهٔ RTL/جلالی. [پروژه‌ها: Izadi Academy, Paye Academy, Market Signals, Rayka Shimi Saba, Physio Fardis, A–Z]
-- Cloudflare Workers: API و داشبورد سرورلس سیگنال‌های بازار. [پروژه‌ها: Market Signals]
-- Cloudflare R2: ذخیره‌سازی آبجکت برای دفتر معاملات کاغذی، کش بک‌تست و خلاصهٔ اخبار. [پروژه‌ها: Market Signals]
-- Docker & Compose: استک‌های چندسرویسی Production با هلث‌چک و والیوم. [پروژه‌ها: Peyda, CafeCRM, Mr Amouzesh, Paye Academy, Market Signals, FinAI (DB)]
-- Nginx / Gunicorn: ریورس پروکسی و سرو WSGI در Production. [پروژه‌ها: CafeCRM, Paye Academy, Izadi Academy]
-- Linux / Bash / systemd: مدیریت سرور، اسکریپت‌های استقرار، کرون‌جاب و مدیریت سرویس‌ها. [پروژه‌ها: Production deployments; Paye Academy daily reports (cron)]
-- Git & GitHub: کنترل نسخه در ۳۲ ریپو، شاخه‌بندی و مستندسازی. [پروژه‌ها: All projects]
-- GitHub Actions: بیلد CI و اتوماسیون ریپوها. [پروژه‌ها: Paydar, Peyda]
-- pytest / Pydantic / Ruff: تست‌های واحد، امنیتی و جریانی؛ اعتبارسنجی اسکیما؛ لینت. [پروژه‌ها: Peyda, Paye Academy, FinAI, Izadi Academy]
-- Technical & Local SEO / JSON-LD: دادهٔ ساخت‌یافته، سایت‌مپ، llms.txt و صفحات فرود محلی. [پروژه‌ها: Izadi Academy, Physio Fardis, A–Z, e-commerce]
-- Telegram Bot API: ارسال گزارش مطالعه، هشدار لید و تأیید پاسخ با بات. [پروژه‌ها: Paye Academy, Peyda (@peyda_bot)]
-- SMS / OTP APIs: کد یک‌بارمصرف ثبت‌نام با محدودیت نرخ و ورود OTP. [پروژه‌ها: Paye Academy, e-commerce]
-- SQL / SQLite: مدل‌سازی رابطه‌ای؛ SQLite برای اپ‌های تک‌سروره و دفترها. [پروژه‌ها: Izadi Academy, Market Signals (Node mode), Helli8, e-commerce]
-- C: موتور ری‌کستینگ بلادرنگ با بیلد Make. [پروژه‌ها: My-Raycaster-Launch]
-- C++: منطق بازی شطرنج کنسولی، الگوریتم و ساختمان داده. [پروژه‌ها: Chess]
-- VPN / Networking (Network+): راه‌اندازی VPN با آی‌پی ثابت و پروتکل‌های مختلف روی TCP/UDP؛ مفاهیم TCP/IP، DNS، DHCP، سابنتینگ و روتینگ/سوییچینگ. [پروژه‌ها: Infrastructure work]
+پیدا — Python, Django, PostgreSQL, pgvector, Celery, Redis, LLM APIs, Pydantic, NumPy, Telethon, instagrapi, Gunicorn, Docker Compose, pytest, twitter-cli, Telegram Bot API, Fernet, WhiteNoise, Ruff, Docker, Psycopg, Pillow, Django Templates, HTML, CSS, JavaScript, GitHub Actions, pytest-django, pytest-asyncio, Pydantic Settings, curl_cffi, Segno, asyncio, Celery Beat, REST APIs, RAG, python-socks, Xray, python-dotenv, Django ORM
+بیگ‌ریپورت — Python, Django, PostgreSQL, Gunicorn, OpenPyXL, jdatetime, LLM APIs, JavaScript, Psycopg, Pillow, Django Templates, HTML, CSS, python-decouple, REST APIs, Requests, Django ORM
+کافه سی‌آر‌ام — Python, Django, Django REST Framework, PostgreSQL, Geopy, LLM APIs, Gunicorn, Nginx, Docker Compose, ESC/POS, Certbot, pandas, OpenPyXL, scikit-learn, Matplotlib, Docker, Psycopg, Pillow, Django Templates, HTML, CSS, JavaScript, REST APIs, jdatetime, KMeans, PCA, StandardScaler, RFM, QR codes, SMS API, Django ORM
+مستر آموزش — Python, Django, PostgreSQL, Redis, Gunicorn, Docker Compose, JavaScript, Bale Pay, SQLite, Docker, Psycopg, Django Templates, HTML, CSS, Webhooks, CSV, Django ORM
+آکادمی پایدار — React, TypeScript, Vite, Tailwind CSS, Canvas API, Lucide, Oxlint, GitHub Actions, HTML, CSS, Node.js, npm
+مؤسسه حقوقی جعفر ایزدی — Python, Django, SQLite, Pillow, jdatetime, Gunicorn, HTML, CSS, JavaScript, Technical SEO, JSON-LD, Django Templates, Django Forms, JSON API, Django ORM
+آکادمی پایه — Python, Django, Django REST Framework, PostgreSQL, Redis, JWT, Gunicorn, Docker Compose, JavaScript, Telegram Bot API, Cron, django-cors-headers, SMS / OTP, Docker, Psycopg, Pillow, Django Templates, HTML, CSS, python-dotenv, REST APIs, Requests, SimpleJWT, Django ORM
+ای‌تو‌زد — React, TypeScript, Vite, Tailwind CSS, Three.js, Lucide, WebGL, HTML, CSS, Node.js, npm, Canvas API
+داشبورد بازار — JavaScript, HTML, CSS, Cloudflare Workers, Cloudflare R2, Node.js, Hyperliquid API, TradeXYZ, SQLite, React, Wrangler, Docker, Docker Compose, REST APIs
+فین‌ای‌آی — Python, Django, PostgreSQL, Argon2, Docker Compose, django-ratelimit, Docker, Psycopg, Django Templates, python-dotenv, Django ORM
+رایکا شیمی صبا — Python, Django, PostgreSQL, django-storages, Boto3, Pillow, HTML, CSS, JavaScript, CKEditor, SQLite, Psycopg, Django Templates, Django ORM
+فیزیوتراپی فردیس — Python, Django, HTML, CSS, JavaScript, PostgreSQL, Gunicorn, django-axes, Technical SEO, Psycopg, Pillow, Django Templates, python-dotenv, JSON-LD, Nginx, systemd, Linux, Bash, Django ORM
+سیستم معاملات الگوریتمی — Python, pandas, NumPy, scikit-learn, Random Forest, Matplotlib, Tkinter
+زیباساز — Python, Django, PostgreSQL, Redis, CKEditor, Pillow, JavaScript, AJAX, django-mptt, django-embed-video, WhiteNoise, SMS / OTP, Psycopg, Django Templates, python-decouple, REST APIs, Requests, Django ORM
+حلی ۸ — Dart, Flutter, WebView, Chewie, SharedPreferences, http, image_picker, file_picker, flutter_uploader, cached_network_image, audioplayers, audio_video_progress_bar, Flutter Localizations, Cupertino Icons, hexcolor
+شطرنج کنسولی — C++
+بازی فضایی — C#, .NET 8, Windows Forms, GDI+, SQLite, Microsoft.Data.Sqlite
+آزمایشگاه اتوماتا — Python, Pygame, NumPy, SciPy
+آزمون استراتژی سهام — Python, pandas, Matplotlib, Seaborn, CSV
+تایم‌وایب — React, TypeScript, Vite, Tailwind CSS, Hono, Zod, Cloudflare Workers, Cloudflare D1, PWA, Vitest, Playwright, esbuild, Telegram Mini Apps, Telegram Bot API, Web Crypto API, HTML, CSS, REST APIs, Node.js, npm, Lucide, Vazirmatn, Chromium
+موتور ری‌کستینگ — C, raylib, DDA, GNU Make, GCC, OpenGL, X11
+https://mtaham84.github.io/My_Resume/portfolio.html?lang=fa

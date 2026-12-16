@@ -14,6 +14,7 @@
 
   function getLanguage() {
 
+    if (document.body.classList.contains("resume")) return location.pathname.endsWith("cv-fa.html") ? "fa" : "en";
     const requested = new URLSearchParams(window.location.search).get("lang");
     if (requested === "en" || requested === "fa") return requested;
     // Bare links always open in English; internal navigation carries lang explicitly.
@@ -229,6 +230,16 @@
     try { localStorage.setItem(STORAGE_KEY, language); } catch (_) {}
 
 
+    const next = document.querySelector('[name="_next"]');
+    if (next) {
+      const url = new URL(next.value);
+      url.searchParams.set("lang",language);
+      next.value = url.href;
+    }
+    const menu = document.querySelector('.hamburger');
+    if (menu) menu.setAttribute('aria-label', isPersian ? 'منوی سایت' : 'Site menu');
+    const search = document.querySelector('#filter');
+    if (search) search.setAttribute('aria-label',search.placeholder);
     window.__currentLanguage =
       language;
 
@@ -256,6 +267,10 @@
               );
 
 
+            if (document.body.classList.contains("resume")) {
+              if (selectedLanguage !== getLanguage()) location.assign(selectedLanguage === "fa" ? "cv-fa.html" : "cv.html");
+              return;
+            }
             const currentScroll =
               window.scrollY;
 
@@ -435,4 +450,45 @@
   );
 
 
+})();
+(function () {
+  // Resolve inbound links from the technology index even when the list is collapsed.
+  function reveal() {
+    const target = document.getElementById(location.hash.slice(1));
+    if (!target) return;
+    const group = target.closest('details.technology');
+    if (!group) return;
+    group.open = true;
+    target.scrollIntoView({block: 'start'});
+    if (target.hasAttribute('tabindex')) target.focus({preventScroll:true});
+  }
+  window.addEventListener('hashchange', reveal);
+  document.addEventListener('click', event => {
+    const chip = event.target.closest('[data-role-link]');
+    if (chip && chip.hash === location.hash) reveal();
+  });
+  window.addEventListener('DOMContentLoaded', () => {
+    const status = document.querySelector('#submission-status');
+    if (status && new URLSearchParams(location.search).get('submitted') === '1') status.hidden = false;
+    const field = document.querySelector('#filter');
+    if (field) {
+      const rows = [...document.querySelectorAll('.lookup')];
+      const normalize = s => s.toLowerCase().replace(/[يى]/g,'ی').replace(/ك/g,'ک').replace(/[\s\u200c_-]/g,'');
+      const keys = rows.map(row => normalize(row.querySelector('summary').textContent + ' ' +
+        [...row.querySelectorAll('[data-en]')].map(el => el.dataset.en + ' ' + el.dataset.fa).join(' ')));
+      field.addEventListener('input', () => {
+        const q = normalize(field.value);
+        rows.forEach((row,i) => row.hidden = !keys[i].includes(q));
+        document.querySelector('output').textContent = rows.filter(row => !row.hidden).length;
+      });
+    }
+    const menu = document.querySelector('.hamburger');
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && menu?.getAttribute('aria-expanded') === 'true') {
+        menu.click();
+        menu.focus();
+      }
+    });
+    reveal();
+  });
 })();

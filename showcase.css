@@ -90,3 +90,109 @@ h3{font-size:21px}.work{padding:19px}.brand{font-size:17px}
 .hero p{margin-top:20px}
 }
 @media(max-width:360px){.actions{gap:12px;font-size:14px}.primary{padding:10px 12px}}
+
+/* Shared navigation, cards and form controls */
+body{background:radial-gradient(ellipse 740px 430px at 74% 40px,#14313777,transparent),#0b1019;min-height:100vh}
+main,.site section,article,.channel>div,.lead-form>div,.lookup,.row>*{min-width:0;overflow-wrap:anywhere}
+.navbar [aria-current],.about main a,.education main a,.resume main a{color:var(--accent)}
+.navbar [aria-current]{text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:2px}
+.navbar a:hover,.more:hover,.out:hover,.lookup a:hover,.resume main a:hover{text-decoration:underline;text-underline-offset:5px}
+.topline{padding-top:36px}.topline+.jump{margin-bottom:26px}
+section>h2,.academic-grade-grid,.timeline-title,.lead-form,.catalog,.channels,.soft-skills-grid{margin-block:14px 20px}
+.work,.channel,.project-teaser-card,.timeline-card,.academic-grade-card,.lead-form,.resume article,.explore-card,.lookup{
+background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:clamp(17px,2.2vw,27px)}
+.heading h2,section>h2:first-child{margin-block-start:0}
+.topline h1,.portfolio h1,.sheet h1{font-size:clamp(31px,4vw,44px)}
+h3,.resume h3{font-size:clamp(19px,2vw,23px)}
+:lang(fa) .mark,.mark{width:21px;height:21px;max-width:100%}
+.contact .channel,.tags a,.search,.lookup summary,.lookup a,.cvactions,.ml-badges,.contacts,.bio,.soft-card-top{display:flex;align-items:center;gap:12px}
+.channels,.timeline,.academic-grade-grid,.soft-skills-grid,.catalog,#experience>div,.explore-grid,.lead-form,.grade-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.channels{margin-block:25px 38px}
+.channel{padding:20px;gap:16px!important}
+.channel .mark{width:38px;height:38px;background:#193342;padding:8px;border-radius:11px;color:var(--accent)}
+.channel bdi{display:block;color:var(--muted);font:15px/1.7 Inter,Arial;overflow-wrap:anywhere;text-align:start}
+:lang(fa) .channel bdi{text-align:right}
+.channel:hover,.tags a:hover,.lookup[open]{border-color:var(--accent);background:#172935}
+.contact #inquiry{max-width:860px;margin:auto;padding-bottom:52px}
+.lead-form,.timeline,.explore-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.lead-form{margin-top:24px;gap:20px}
+.field-full,.lead-form button{grid-column:1/-1}
+.lead-form button,.cvactions button{justify-self:start;cursor:pointer;font:inherit;font-weight:650}
+label{display:block;margin-bottom:6px}
+input,textarea,select{width:100%;min-width:0;border:1px solid #405367;border-radius:10px;background:#0c1421;color:var(--ink);font:inherit;padding:11px 13px;line-height:1.6}
+input::placeholder,textarea::placeholder{color:#a4b3c6;opacity:1}
+textarea{min-height:150px;resize:vertical}
+option{color:var(--ink);background:#121b27}
+#lead-form-note,.soft-card-evidence,.soft-card-top,.timeline-subtitle,.resume .meta,figcaption{font-size:15px;color:var(--muted)}
+#submission-status{margin-block:20px;color:var(--accent)}
+.timeline-date,.project-teaser-category,.soft-card-number,.academic-grade-value,.grade strong,.role,.featured-badge{color:var(--accent);font-weight:650}
+.timeline-desc,.timeline-subtitle,.academic-grade-card p,.bio p+p,.resume article p,.resume .role{margin-block:10px}
+.academic-grade-value{font:600 21px/1.6 Inter,Arial;display:flex;align-items:center;gap:6px}
+:lang(fa) .academic-grade-value{justify-content:flex-end}
+.academic-grade-value span{font-size:14px;color:var(--muted)}
+meter{width:100%;accent-color:var(--accent);height:10px}
+meter::-webkit-meter-optimum-value{background:var(--accent)}
+#university-projects .academic-grade-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.academic-grade-card a,.project-teaser-card a,.btn-primary,.btn-secondary{display:inline-block;margin-top:12px}
+.bio{gap:26px;padding-block:14px 36px}.bio img{width:136px;aspect-ratio:1;border-radius:50%;border:3px solid var(--line)}
+.about section>.tags{margin-bottom:18px}
+.about .search{max-width:660px;margin-block:25px 15px;padding:0 16px;border:1px solid var(--line);background:var(--surface);border-radius:12px}
+.search input{border:none;background:none}
+.search output,.site summary bdi{color:var(--muted);font-size:14px;font-weight:500}
+.catalog{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-items:start}
+.lookup{margin:0;padding:0;border-radius:12px}
+.lookup summary{padding:14px;font-size:15px;gap:9px;color:var(--ink);line-height:1.55}
+.lookup summary bdi{margin-inline-start:auto}
+.lookup summary:after{content:"+";color:var(--accent);font-size:18px}
+.lookup[open] summary:after{content:"−"}
+.lookup a{padding:10px 14px;border-top:1px solid var(--line)}
+[hidden]{display:none!important}
+.tags a{gap:6px;font:500 14px/1.45 Inter,Arial;background:#192634;padding:7px 10px;border:1px solid #344557;border-radius:9px}
+.tags a,.tags span{max-width:100%;overflow-wrap:anywhere}
+.jump-tags{gap:7px}
+.technology dl>div{grid-template-columns:1fr;gap:6px;padding:16px 4px;border-radius:6px;scroll-margin-top:14px}
+.technology dl>div:target{background:#18333a;outline:1px solid #6abcae;padding-inline:12px}
+.technology dt{color:#d5f4ff;font-size:16px;max-width:100%}
+.technology dd{font-size:16px;line-height:1.8}
+:lang(fa) .technology dd{line-height:2}
+summary bdi{padding-inline-start:6px}
+#projects .compact-stack{width:100%;margin-top:20px}
+#projects .work>.more{margin-top:auto;padding-top:18px}
+.portfolio .grid{align-items:stretch}
+.portfolio article:has(details[open]){align-self:start}
+.portfolio .grid:has(details[open]){align-items:start}
+.portfolio .work:has(.technology:target){border-color:var(--accent)}
+/* CV reuses the site palette on screen. Print keeps the document stylesheet. */
+.cvactions,.contacts,.ml-badges{flex-wrap:wrap;gap:12px 20px}
+.cvactions{margin:30px 0}
+.sheet header{padding-bottom:24px}.sheet .role{font-size:20px}
+.contacts{font-size:15px}
+.resume article,.explore-grid{margin-top:16px}
+.resume article h3{margin-top:0}
+.resume main ul{padding-inline-start:23px;color:var(--muted)}
+.resume li+li,.resume .tags,.grade-grid{margin-block:10px}
+.resume main section>h2{font-size:clamp(22px,2.6vw,29px)}
+.resume article .tags{margin:16px 0}
+.resume main article a{overflow-wrap:anywhere}
+.cv-page-footer{display:none}
+.grade strong{display:block}
+@media(max-width:1000px){
+.catalog{grid-template-columns:repeat(3,minmax(0,1fr))}
+.channels,.soft-skills-grid,.academic-grade-grid,#experience>div{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:740px){
+.catalog,.grade-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.timeline,.channels,.soft-skills-grid,.explore-grid,.lead-form,#experience>div,#university-projects .academic-grade-grid{grid-template-columns:1fr}
+.channels{gap:9px;margin-block:18px 26px}
+.channel{padding:11px 15px;border-radius:13px}
+.channel bdi{font-size:15px;line-height:1.5}
+.channel strong{font-size:14px;line-height:1.6}
+.bio{align-items:start;flex-direction:column;gap:16px}
+.bio img{width:90px}
+.lead-form button{width:100%}
+.academic-grade-card{padding:14px}.academic-grade-card h3{font-size:17px}
+.lookup summary{font-size:14px;padding:10px;gap:6px}
+.topline{padding-top:22px}
+}
+@media(max-width:520px){.catalog{grid-template-columns:1fr}.lookup summary{font-size:16px;padding:12px 16px}.academic-grade-grid{gap:9px}}
+@media(max-width:360px){.academic-grade-grid,.grade-grid{grid-template-columns:1fr}}
