@@ -42,12 +42,12 @@ MVP | Django، PostgreSQL / pgvector، ورکرهای ناهمگام، Docker
 - جداسازی مستأجران، پیش‌نویس پاسخ با بازبینی فروشنده و پایش توکن و هزینه هر پیام.
 
 ★ پروژه اصلی — CafeCRM — مدیریت کافه و رستوران
-Production | عملیات رستوران با کمک هوش مصنوعی | https://coffecrm.ir
+در Production بود | عملیات رستوران با کمک هوش مصنوعی | coffecrm.ir — مهلت هاستینگ/سرور به پایان رسیده و سایت دیگر آنلاین نیست
 - دستیار محاوره‌ای پیشنهاد منو، سفارش با QR سر میز، کانبان آشپزخانه، چاپ فیش حرارتی و فاکتور A5.
 - تحلیل سودآوری منو، بخش‌بندی مشتری RFM، پیامک وفاداری و مدیریت حقوق کارکنان.
 
 ★ پروژه اصلی — مستر آموزش — سامانه مدیریت یادگیری
-Production | Django، PostgreSQL، Redis، Docker | https://masteramoozesh.ir
+Production | Django، PostgreSQL، Redis، Docker | https://mramouzesh.com
 - مسیریاب تحصیلی، پورتال‌های چندنقشی، کاتالوگ پویای دوره‌ها، جلسات و جزوات.
 - مدیریت سرنخ کارکنان، تماس از مرورگر، خروجی CSV و استقرار کانتینری همراه پشتیبان‌گیری.
 
@@ -59,7 +59,7 @@ Random Forest · مهندسی ویژگی · بک‌تست | https://github.com/m
 پیش‌بینی جهت روز بعد سهام با Random Forest شامل ۱۵۰ درخت و عمق ۱۰، با ویژگی‌هایی مانند RSI، MACD، بازده و نوسان، بازآموزی هر ۳ تا ۵ روز معاملاتی و بک‌تست زمانی. بیش از ۲۰ ویژگی مهندسی‌شده، کنترل ریسک مبتنی بر ATR و رابط تحلیلی Tkinter ساخته شد.
 
 پایدار — وب‌سایت کسب‌وکار و آکادمی
-React · TypeScript · Vite · Tailwind CSS · Canvas | https://paydaracademy.com/
+React · TypeScript · Vite · Tailwind CSS · Canvas | https://academypaydar.com
 وب‌سایت فارسی کامپوننت‌محور برای معرفی خدمات مشاوره کسب‌وکار و برنامه‌های آکادمی؛ شامل انتخاب مدل همکاری، بخش مشاوره، تم روشن و تیره و تم‌های کسب‌وکار با ذخیره محلی و انیمیشن تغییر تم مبتنی بر Canvas با رعایت تنظیم کاهش حرکت.
 
 آکادمی ایزدی — سامانه خدمات حقوقی و مشاوره
@@ -67,7 +67,7 @@ Python · Django · HTML/CSS · JavaScript · سئوی فنی
 صفحات خدمات حقوقی و کاتالوگ دوره متصل به پایگاه داده، رزرو مشاوره، ارزیابی اولیه پرونده با کد پیگیری، APIهای تماس و پنل اختصاصی وکیل؛ همراه با صفحات فرود خدمت و شهر، sitemap.xml، robots.txt و llms.txt.
 
 آکادمی پایه — پلتفرم مشاوره تحصیلی
-Django · DRF · PostgreSQL · Redis · JWT · Docker
+Django · DRF · PostgreSQL · Redis · JWT · Docker | https://paye.academy
 فرایندهای دانش‌آموز و مشاور، درخواست همکاری مشاوران، وضعیت بررسی، پلن‌های مشاوره و زمان‌بندی گزارش مطالعه؛ فرمان گزارش روزانه جلسات تکمیل‌شده را پردازش می‌کند و گزارش هر تایمر را یک‌بار ثبت می‌کند. شامل بک‌اند Django REST و تنظیمات کانتینری.
 
 A–Z — وب‌سایت راهکارهای ایجنتیک و بازاریابی دیجیتال
@@ -83,7 +83,7 @@ Python · Django · PostgreSQL · Argon2 · Docker
 زیرساخت اولیه جنگو با مدل حساب، دارایی، بدهی و هدف مالی، محاسبه قطعی ارزش خالص و سرمایه قابل‌سرمایه‌گذاری، تحلیل هزینه‌ها، تست منطق مالی، رابط ارائه‌دهندگان و توابع ابزار AI.
 
 پروژه‌های وب و مهندسی دیگر
-وب‌سایت رایکا شیمی صبا (raykashimisaba.com)، وب‌سایت فیزیوتراپی فردیس و سئوی فنی و محلی (physio-fardis.ir)، فروشگاه اینترنتی فول‌استک، پلتفرم آموزشی Helli8 و موتور Raycasting با C و Raylib.
+وب‌سایت رایکا شیمی صبا (raykashimisaba.com (مهلت هاستینگ/سرور به پایان رسیده و سایت دیگر آنلاین نیست))، وب‌سایت فیزیوتراپی فردیس و سئوی فنی و محلی (physio-fardis.ir (مهلت هاستینگ/سرور به پایان رسیده و سایت دیگر آنلاین نیست))، فروشگاه اینترنتی فول‌استک، پلتفرم آموزشی Helli8 و موتور Raycasting با C و Raylib.
 
 در حال کار روی
 یادگیری ماشین (ML)، یادگیری عمیق (DL) و یادگیری تقویتی (RL): در حال مطالعه و ساخت پروژه با روش‌های ML، DL و RL هستم و کارم در یادگیری ماشین کلاسیک و هوش مصنوعی ایجنتیک را به سمت آموزش مدل، شبکه‌های عصبی و تصمیم‌گیری ترتیبی گسترش می‌دهم.
@@ -95,3 +95,40 @@ Python · Django · PostgreSQL · Argon2 · Docker
 کارشناسی مهندسی کامپیوتر — دانشگاه علم و صنعت ایران
 ۲۰۲۳ تا ۲۰۲۸ (پیش‌بینی‌شده) | معدل ۱۸٫۷۹ از ۲۰
 احتمال و آمار ۲۰/۲۰ | ریاضی عمومی ۱: ۱۹٫۵/۲۰ | مبانی برنامه‌نویسی ۱۹/۲۰ | ساختمان داده و الگوریتم‌ها ۱۸٫۵/۲۰
+
+کاربرد تکنولوژی‌ها در پروژه‌ها
+- Python: زبان اصلی بک‌اندهای Django، پایپ‌لاین‌های هوش مصنوعی، کراولرها و اسکریپت‌های داده. [پروژه‌ها: BigReport, Peyda, CafeCRM, Mr Amouzesh, Paye Academy, FinAI, Izadi Academy]
+- Django: فریم‌ورک وب برای سامانه‌های CRM/ERP، LMS، رستوران و مشاوره: مدل‌ها، پنل مدیریت، احراز هویت و قالب‌ها. [پروژه‌ها: BigReport, Peyda, CafeCRM, Mr Amouzesh, Paye Academy, FinAI, Izadi Academy, Physio Fardis, e-commerce]
+- Django REST Framework: لایهٔ API با سریالایزر و دسترسی‌ها برای فرانت‌اند جدا. [پروژه‌ها: Paye Academy]
+- REST APIs & JWT: APIهای احراز هویت‌شده با SimpleJWT، لیست مجاز CORS و ورود با کد یک‌بارمصرف. [پروژه‌ها: Paye Academy, e-commerce (OTP)]
+- PostgreSQL: دیتابیس رابطه‌ای اصلی: دفترهای مالی، پذیرش، مشاوره و داده‌های مالی با تراکنش‌های ACID. [پروژه‌ها: BigReport, Peyda, Mr Amouzesh, Paye Academy, FinAI]
+- pgvector: جست‌وجوی شباهت برداری داخل PostgreSQL برای تطبیق نیت خرید با کاتالوگ فروشنده. [پروژه‌ها: Peyda]
+- Redis: کش و سشن‌های سریع؛ لایهٔ کش/بروکر در استک‌های Production. [پروژه‌ها: Paye Academy, Peyda, CafeCRM, Mr Amouzesh]
+- Celery: تسک‌های پس‌زمینهٔ ناهمگام: کراولینگ، تحلیل و اطلاع‌رسانی. [پروژه‌ها: Peyda, CafeCRM]
+- LLM & Agentic Workflows: استخراج نیت خرید، امتیازدهی لید، پیش‌نویس پاسخ و ردیابی هزینهٔ استنتاج مدل. [پروژه‌ها: Peyda, BigReport (Luna AI), CafeCRM (menu advisor)]
+- RAG & Prompt Engineering: پرامپت‌های مبتنی بر بازیابی و خروجی ساخت‌یافته برای دستیارهای هوش مصنوعی. [پروژه‌ها: Peyda, CafeCRM]
+- pandas: پاک‌سازی و تحلیل داده‌های بازار و سهام. [پروژه‌ها: ML Trading, startML_Pandas]
+- NumPy: محاسبات عددی زیر کدهای یادگیری ماشین و تحلیل سیگنال. [پروژه‌ها: ML Trading]
+- scikit-learn: مدل‌های کلاسیک یادگیری ماشین مثل Random Forest و مهندسی ویژگی روی دادهٔ بازار. [پروژه‌ها: ML Trading]
+- ML / DL / RL: در حال کار روی یادگیری عمیق و یادگیری تقویتی، فراتر از ML کلاسیک. [پروژه‌ها: Currently exploring]
+- React: فرانت‌اندهای کامپوننتی سایت‌های بازاریابی و آکادمی. [پروژه‌ها: Paydar, A–Z]
+- TypeScript: کد تایپ‌دار فرانت‌اند و ماژول‌های داده. [پروژه‌ها: Paydar, A–Z, TimeVibe]
+- Vite: سرور توسعه و بیلد Production اپ‌های React. [پروژه‌ها: Paydar, A–Z, TimeVibe]
+- Tailwind CSS: استایل‌دهی Utility-first با پشتیبانی RTL و تم‌ها. [پروژه‌ها: Paydar, A–Z]
+- Three.js / Canvas: کامپوننت مکعب روبیک با WebGL؛ انیمیشن‌های ذره‌ای و تم با Canvas. [پروژه‌ها: A–Z (Three.js), Paydar (Canvas)]
+- HTML5 / CSS3 / JavaScript: فرانت‌اندهای سروررندر و وانیلا، داشبوردها، جریان‌های AJAX و تجربهٔ RTL/جلالی. [پروژه‌ها: Izadi Academy, Paye Academy, Market Signals, Rayka Shimi Saba, Physio Fardis, A–Z]
+- Cloudflare Workers: API و داشبورد سرورلس سیگنال‌های بازار. [پروژه‌ها: Market Signals]
+- Cloudflare R2: ذخیره‌سازی آبجکت برای دفتر معاملات کاغذی، کش بک‌تست و خلاصهٔ اخبار. [پروژه‌ها: Market Signals]
+- Docker & Compose: استک‌های چندسرویسی Production با هلث‌چک و والیوم. [پروژه‌ها: Peyda, CafeCRM, Mr Amouzesh, Paye Academy, Market Signals, FinAI (DB)]
+- Nginx / Gunicorn: ریورس پروکسی و سرو WSGI در Production. [پروژه‌ها: CafeCRM, Paye Academy, Izadi Academy]
+- Linux / Bash / systemd: مدیریت سرور، اسکریپت‌های استقرار، کرون‌جاب و مدیریت سرویس‌ها. [پروژه‌ها: Production deployments; Paye Academy daily reports (cron)]
+- Git & GitHub: کنترل نسخه در ۳۲ ریپو، شاخه‌بندی و مستندسازی. [پروژه‌ها: All projects]
+- GitHub Actions: بیلد CI و اتوماسیون ریپوها. [پروژه‌ها: Paydar, Peyda]
+- pytest / Pydantic / Ruff: تست‌های واحد، امنیتی و جریانی؛ اعتبارسنجی اسکیما؛ لینت. [پروژه‌ها: Peyda, Paye Academy, FinAI, Izadi Academy]
+- Technical & Local SEO / JSON-LD: دادهٔ ساخت‌یافته، سایت‌مپ، llms.txt و صفحات فرود محلی. [پروژه‌ها: Izadi Academy, Physio Fardis, A–Z, e-commerce]
+- Telegram Bot API: ارسال گزارش مطالعه، هشدار لید و تأیید پاسخ با بات. [پروژه‌ها: Paye Academy, Peyda (@peyda_bot)]
+- SMS / OTP APIs: کد یک‌بارمصرف ثبت‌نام با محدودیت نرخ و ورود OTP. [پروژه‌ها: Paye Academy, e-commerce]
+- SQL / SQLite: مدل‌سازی رابطه‌ای؛ SQLite برای اپ‌های تک‌سروره و دفترها. [پروژه‌ها: Izadi Academy, Market Signals (Node mode), Helli8, e-commerce]
+- C: موتور ری‌کستینگ بلادرنگ با بیلد Make. [پروژه‌ها: My-Raycaster-Launch]
+- C++: منطق بازی شطرنج کنسولی، الگوریتم و ساختمان داده. [پروژه‌ها: Chess]
+- VPN / Networking (Network+): راه‌اندازی VPN با آی‌پی ثابت و پروتکل‌های مختلف روی TCP/UDP؛ مفاهیم TCP/IP، DNS، DHCP، سابنتینگ و روتینگ/سوییچینگ. [پروژه‌ها: Infrastructure work]
