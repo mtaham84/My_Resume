@@ -4,7 +4,7 @@ mtaha2005b@gmail.com | github.com/mtaham84 | linkedin.com/in/taha-mousavi-875988
 mtaham84.github.io/My_Resume/
 
 PROFESSIONAL SUMMARY
-Computer engineering student and software engineer building production Python/Django backends and LLM-powered business automation. Experience across relational data modelling, REST APIs, asynchronous processing, agentic AI workflows and containerised deployment. Currently deepening work in machine learning, deep learning and reinforcement learning. Open to international remote engineering roles and startup collaboration.
+Computer engineering student and software engineer building production Python/Django backends and LLM-powered business automation. Experience across relational data modelling, REST APIs, asynchronous processing, agentic AI workflows and containerised deployment. Currently deepening work in machine learning, deep learning and reinforcement learning.
 
 ENGINEERING EXPERIENCE
 
@@ -84,6 +84,33 @@ Django foundation with financial account, asset, liability and goal models, dete
 
 Additional Web & Engineering Projects
 Rayka Shimi Saba: responsive cosmetics brand website (raykashimisaba.com (Hosting period ended — no longer live)). Physio Fardis: healthcare website with technical/local SEO (physio-fardis.ir (Hosting period ended — no longer live)). Also a full-stack e-commerce project, the Helli8 learning platform and a C raycasting engine (Raylib).
+
+
+ENGINEERING & UNIVERSITY PROJECTS
+
+Chess — C++ Console Game
+C++ | https://github.com/mtaham84/Chess
+Two-player console chess in C++: full piece-movement validation, turn handling, capture scoring and game-end detection on an 8×8 board.
+
+Space Shooter — Advanced Programming Final
+C#, .NET 8, SQLite | https://github.com/mtaham84/AP_Final
+2D arcade space shooter in C# / .NET 8 with Windows Forms and GDI+ rendering: 10 escalating waves, four enemy types, power-ups, an in-game shop and persistent SQLite storage for coins, high score and items. Object-oriented architecture with Factory and Observer patterns.
+
+Theory of Languages & Automata — Turing Machines and Cellular Automata
+Python, Pygame | https://github.com/mtaham84/TLA_Project
+IUST Theory of Languages & Automata course project in Python: a Turing machine simulator with bidirectional tape, unary addition/multiplication and Busy Beaver exploration, plus Conway's Game of Life and Langton's Ant cellular automata with Pygame viewers and logic gates built inside Game of Life.
+
+Stock Backtester — First Financial Data Project
+Python, pandas | https://github.com/mtaham84/startML_Pandas
+First financial data-analysis project: a stock backtester in Python with pandas, Matplotlib and Seaborn — RSI and moving-average signals, moving-average period optimisation (40–150), win-rate and capital tracking with compounding, and charts.
+
+TimeVibe — Student Commute & Activity Pilot
+TypeScript, Vite, Cloudflare, Playwright
+Limited pilot web app for verified IUST students: student discovery, shared commutes with 148-station Tehran/Karaj metro routing and group activities, with verified accounts, member chat, moderation and PWA install. TypeScript/Vite front-end deployed on Cloudflare, with Playwright tests.
+
+C RayCaster Engine (Raylib)
+C | https://github.com/mtaham84/My-Raycaster-Launch
+A C graphics project using Raylib, with DDA raycasting, a 2D grid rendered into a 3D view, a real-time map editor, minimap and map save/load.
 
 CURRENTLY EXPLORING
 Machine Learning (ML), Deep Learning (DL) and Reinforcement Learning (RL): actively studying and building with ML, DL and RL methods, extending classical-ML and LLM/agentic-AI work toward model training, neural networks and sequential decision-making.
