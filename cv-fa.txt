@@ -1,149 +1,46 @@
 سید محمد طاها موسوی
-مهندس فول‌استک و توسعهٔ نرم‌افزارهای هوش مصنوعی
-mtaha2005b@gmail.com | github.com/mtaham84 | linkedin.com/in/taha-mousavi-875988193
-mtaham84.github.io/My_Resume/
-
-خلاصه حرفه‌ای
-دانشجوی مهندسی کامپیوتر و مهندس نرم‌افزار با تجربه ساخت بک‌اندهای Production با Python/Django و اتوماسیون کسب‌وکار مبتنی بر مدل‌های زبانی. تجربه در مدل‌سازی داده رابطه‌ای، REST API، پردازش ناهمگام، گردش‌کارهای ایجنتیک و استقرار کانتینری. در حال کار روی یادگیری ماشین، یادگیری عمیق و یادگیری تقویتی هستم.
-
-سوابق مهندسی و آموزشی
-
-مهندس نرم‌افزار — پروژه‌های کارفرمایی
-- توسعه و استقرار سامانه‌های CRM، ERP، مدیریت رستوران و آموزش؛ شامل گردش‌کارهای مالی، کنترل دسترسی نقش‌محور، زمان‌بندی و گزارش‌گیری.
-- طراحی REST API و مدل‌های رابطه‌ای، کارهای پس‌زمینه و استقرار با Docker، PostgreSQL، Redis، Linux و Nginx.
-
-توسعه محصول — پیدا (در مرحله توسعه MVP)
-سپتامبر ۲۰۲۶ تاکنون
-- توسعه MVP کشف مشتری چندمستأجری از محتوای اجتماعی: تشخیص قصد خرید با LLM و تطبیق معنایی کاتالوگ با pgvector.
-- پیش‌نویس پاسخ با بازبینی فروشنده و پایش هزینه استنتاج هر پیام.
-
-دستیار آموزشی — دانشگاه علم و صنعت ایران
-مبانی برنامه‌نویسی | ۲۰۲۴ تاکنون
-- کمک به دانشجویان در تمرین‌های پایتون، رفع خطا و جلسات آزمایشگاهی.
-
+مهندس نرم‌افزار فول‌استک و هوش مصنوعی
+09361312432  واتساپ  mtaha2005b@gmail.com  github.com/mtaham84  LinkedIn  Portfolio
+معرفی
+به‌عنوان مهندس فول‌استک، از طراحی رابط کاربری و توسعهٔ بک‌اند تا آزمون و استقرار نرم‌افزار کار می‌کنم. گزارش‌گیری دوره‌ای را خودکار کرده‌ام و از مدل‌های زبانی برای تشخیص درخواست خرید در گفت‌وگوها استفاده کرده‌ام.
+سوابق کاری و آموزشی
+توسعه‌دهنده فول‌استک · پروژه‌های کارفرمایی
+برای آموزشگاه، رستوران و دفتر وکالت ابزارهای رزرو، صورت‌حساب و گزارش‌گیری ساختم. مدل‌های داده و APIهای وب را طراحی و برنامه‌ها را روی لینوکس مستقر کردم.
+توسعه‌دهنده محصول · نسخهٔ اولیهٔ پیدا · از سپتامبر ۲۰۲۶
+در حال توسعهٔ فرایند کشف مشتری با پردازش پس‌زمینه، جست‌وجوی معنایی کاتالوگ و برآورد هزینهٔ هر پیام هستم. فروشنده پیش از ارسال، پاسخ پیشنهادی را بازبینی می‌کند.
+دستیار آموزشی · دانشگاه علم و صنعت ایران · از ۲۰۲۴
+در آزمایشگاه مبانی برنامه‌سازی به دانشجویان در حل تمرین‌های پایتون و اشکال‌زدایی برنامه‌ها کمک می‌کنم.
 مهارت‌های فنی
-زبان‌ها: Python، SQL، JavaScript، TypeScript، C، C++، HTML/CSS
-بک‌اند: Django، Django REST Framework، Celery، Redis، REST API، RBAC
-هوش مصنوعی و یادگیری ماشین: یکپارچه‌سازی LLM، گردش‌کار ایجنتیک، RAG، pgvector، scikit-learn، pandas، NumPy؛ در حال کار روی ML، DL و RL
-داده و زیرساخت: PostgreSQL، تراکنش‌های ACID، ایندکس‌گذاری، Docker، Docker Compose، Linux، Nginx، Git، CI/CD، GitHub Actions، pytest
-شبکه: VPN، آی‌پی ثابت، پروتکل‌های TCP/UDP، مفاهیم Network+
-فرانت‌اند (پروژه‌ای): React، Vite، Tailwind CSS، Three.js، Cloudflare Workers/R2
-
-پروژه‌های منتخب (اصلی)
-
-★ پروژه اصلی — BigReport — سامانه پذیرش، CRM و ERP مالی
-سامانه Production کارفرمایی | Django، PostgreSQL، تحلیل LLM | https://bigreport.ir
-- قیف فروش چندمرحله‌ای با کنترل دسترسی و زمان‌بندی امن تراکنشی؛ قفل دیتابیس از رزرو هم‌زمان جلوگیری می‌کند.
-- دفتر پرداخت و اقساط، پایش بدهی سررسیدشده، شاخص‌های مشاوران، خروجی اکسل و تحلیل قیف فروش با Luna.
-
-★ پروژه اصلی — پیدا — سامانه ایجنتیک کشف مشتری
-MVP | Django، PostgreSQL / pgvector، ورکرهای ناهمگام، Docker
-- خط لوله امتیازدهی قصد خرید در محتوای عمومی شبکه‌های اجتماعی با استدلال LLM و تطبیق برداری کاتالوگ.
-- جداسازی مستأجران، پیش‌نویس پاسخ با بازبینی فروشنده و پایش توکن و هزینه هر پیام.
-
-★ پروژه اصلی — CafeCRM — مدیریت کافه و رستوران
-در Production بود | عملیات رستوران با کمک هوش مصنوعی | coffecrm.ir — مهلت هاستینگ/سرور به پایان رسیده و سایت دیگر آنلاین نیست
-- دستیار محاوره‌ای پیشنهاد منو، سفارش با QR سر میز، کانبان آشپزخانه، چاپ فیش حرارتی و فاکتور A5.
-- تحلیل سودآوری منو، بخش‌بندی مشتری RFM، پیامک وفاداری و مدیریت حقوق کارکنان.
-
-★ پروژه اصلی — مستر آموزش — سامانه مدیریت یادگیری
-Production | Django، PostgreSQL، Redis، Docker | https://mramouzesh.com
-- مسیریاب تحصیلی، پورتال‌های چندنقشی، کاتالوگ پویای دوره‌ها، جلسات و جزوات.
-- مدیریت سرنخ کارکنان، تماس از مرورگر، خروجی CSV و استقرار کانتینری همراه پشتیبان‌گیری.
-
-
-پروژه‌های دیگر
-
-سامانه خودسازگار یادگیری ماشین برای معاملات — پروژه فنی
-Random Forest · مهندسی ویژگی · بک‌تست | https://github.com/mtaham84/Algorithmic_AI_and_covid_analays
-پیش‌بینی جهت روز بعد سهام با Random Forest شامل ۱۵۰ درخت و عمق ۱۰، با ویژگی‌هایی مانند RSI، MACD، بازده و نوسان، بازآموزی هر ۳ تا ۵ روز معاملاتی و بک‌تست زمانی. بیش از ۲۰ ویژگی مهندسی‌شده، کنترل ریسک مبتنی بر ATR و رابط تحلیلی Tkinter ساخته شد.
-
-پایدار — وب‌سایت کسب‌وکار و آکادمی
-React · TypeScript · Vite · Tailwind CSS · Canvas | https://academypaydar.com
-وب‌سایت فارسی کامپوننت‌محور برای معرفی خدمات مشاوره کسب‌وکار و برنامه‌های آکادمی؛ شامل انتخاب مدل همکاری، بخش مشاوره، تم روشن و تیره و تم‌های کسب‌وکار با ذخیره محلی و انیمیشن تغییر تم مبتنی بر Canvas با رعایت تنظیم کاهش حرکت.
-
-مؤسسه حقوقی جعفر ایزدی — izadilawyer.ir
-جعفر ایزدی، وکیل پایه یک دادگستری و مشاور حقوقی دات‌وان، با سابقه مشاوره به بانک سپه و بانک ایران‌زمین.
-Python · Django · HTML/CSS · JavaScript · سئوی فنی
-صفحات خدمات حقوقی و کاتالوگ دوره متصل به پایگاه داده، رزرو مشاوره، ارزیابی اولیه پرونده با کد پیگیری، APIهای تماس و پنل اختصاصی وکیل؛ همراه با صفحات فرود خدمت و شهر، sitemap.xml، robots.txt و llms.txt.
-
-آکادمی پایه — پلتفرم مشاوره تحصیلی
-Django · DRF · PostgreSQL · Redis · JWT · Docker | https://paye.academy
-فرایندهای دانش‌آموز و مشاور، درخواست همکاری مشاوران، وضعیت بررسی، پلن‌های مشاوره و زمان‌بندی گزارش مطالعه؛ فرمان گزارش روزانه جلسات تکمیل‌شده را پردازش می‌کند و گزارش هر تایمر را یک‌بار ثبت می‌کند. شامل بک‌اند Django REST و تنظیمات کانتینری.
-
-A–Z — وب‌سایت راهکارهای ایجنتیک و بازاریابی دیجیتال
-React · TypeScript · Vite · Tailwind CSS · Three.js | https://a-z.business/
-وب‌سایت تعاملی معرفی خدمات با مکعب روبیک سه‌بعدی، ویدیوی برند، نمایش فرایند جذب تا AI و ERP، شبیه‌ساز ایجنت و ERP، محاسبه‌گر ROI و CAC/LTV و پنجره مشاوره.
-
-تابلوی سیگنال بازار — داشبورد پژوهشی چنددارایی
-JavaScript · Cloudflare Workers · R2 · REST API · تحلیل سری زمانی
-داشبورد پژوهشی بیت‌کوین، اتریوم، طلا، نقره، مس و نفت WTI در تایم‌فریم‌های مختلف؛ APIهای Worker داده کندل Hyperliquid و TradeXYZ را دریافت می‌کنند و ترکیب استراتژی، بک‌تست و پیگیری معاملات آزمایشی را با نگهداری داده در R2 اجرا می‌کنند.
-
-FinAI — سیستم مالی شخصی (زیرساخت اولیه MVP)
-Python · Django · PostgreSQL · Argon2 · Docker
-زیرساخت اولیه جنگو با مدل حساب، دارایی، بدهی و هدف مالی، محاسبه قطعی ارزش خالص و سرمایه قابل‌سرمایه‌گذاری، تحلیل هزینه‌ها، تست منطق مالی، رابط ارائه‌دهندگان و توابع ابزار AI.
-
-پروژه‌های وب و مهندسی دیگر
-وب‌سایت رایکا شیمی صبا (raykashimisaba.com (مهلت هاستینگ/سرور به پایان رسیده و سایت دیگر آنلاین نیست))، وب‌سایت فیزیوتراپی فردیس و سئوی فنی و محلی (physio-fardis.ir (مهلت هاستینگ/سرور به پایان رسیده و سایت دیگر آنلاین نیست))، فروشگاه اینترنتی فول‌استک، پلتفرم آموزشی Helli8 و موتور Raycasting با C و Raylib.
-
-
-پروژه‌های مهندسی و دانشگاهی
-
-شطرنج — بازی کنسولی C++
-C++ | https://github.com/mtaham84/Chess
-شطرنج دونفره کنسولی با C++: اعتبارسنجی کامل حرکت مهره‌ها، مدیریت نوبت، امتیازگیری از زدن مهره‌ها و تشخیص پایان بازی روی صفحه ۸×۸.
-
-Space Shooter — پروژه پایانی برنامه‌سازی پیشرفته
-C#, .NET 8, Windows Forms, GDI+, SQLite | https://github.com/mtaham84/AP_Final
-بازی دوبعدی Space Shooter با C# و .NET 8، رابط Windows Forms و رندر GDI+: ده موج با سختی فزاینده، چهار نوع دشمن، Power-up، فروشگاه درون‌بازی و ذخیره پایدار سکه، رکورد و آیتم‌ها در SQLite؛ با معماری شی‌گرا و الگوهای Factory و Observer.
-
-نظریه زبان‌ها و ماشین‌ها — ماشین تورینگ و اتوماتای سلولی
-Python, NumPy, SciPy, Pygame | https://github.com/mtaham84/TLA_Project
-پروژه درس نظریه زبان‌ها و ماشین‌ها در دانشگاه علم و صنعت با Python: شبیه‌ساز ماشین تورینگ با نوار دوطرفه، جمع و ضرب یونری و بررسی مسئله Busy Beaver، به‌همراه اتوماتای سلولی Game of Life و Langton's Ant با نمایشگر Pygame و ساخت گیت‌های منطقی در Game of Life.
-
-بک‌تستر سهام — نخستین پروژه داده مالی
-Python, pandas, Matplotlib, Seaborn | https://github.com/mtaham84/startML_Pandas
-نخستین پروژه تحلیل داده مالی: بک‌تستر سهام با Python و pandas و Matplotlib و Seaborn؛ سیگنال‌های RSI و میانگین متحرک، بهینه‌سازی دوره میانگین متحرک (۴۰ تا ۱۵۰)، رصد نرخ برد و سرمایه با سود مرکب و نمودارها.
-
-تایم‌وایب — پایلوت هم‌مسیر و فعالیت دانشجویی
-React, TypeScript, Hono, Cloudflare D1, Vitest, Playwright
-وب‌اپ پایلوت محدود برای دانشجویان تأییدشده علم و صنعت: کشف هم‌دانشگاهی و هم‌مسیر، مسیریابی متروی تهران و کرج با ۱۴۸ ایستگاه و فعالیت‌های گروهی، با حساب تأییدشده، گفتگوی اعضا، مدیریت و نصب PWA؛ فرانت‌اند TypeScript و Vite روی Cloudflare با تست‌های Playwright.
-
-موتور RayCaster با زبان C و Raylib
-C, raylib, GCC, Make | https://github.com/mtaham84/My-Raycaster-Launch
-پروژه گرافیکی زبان C با Raylib، الگوریتم DDA raycasting، تبدیل نقشه دوبعدی به نمای سه‌بعدی، ویرایشگر زنده نقشه، مینی‌مپ و ذخیره و بارگذاری نقشه.
-
-در حال کار روی
-یادگیری ماشین (ML)، یادگیری عمیق (DL) و یادگیری تقویتی (RL): در حال مطالعه و ساخت پروژه با روش‌های ML، DL و RL هستم و کارم در یادگیری ماشین کلاسیک و هوش مصنوعی ایجنتیک را به سمت آموزش مدل، شبکه‌های عصبی و تصمیم‌گیری ترتیبی گسترش می‌دهم.
-
-شبکه و زیرساخت
-تجربه عملی در ساخت VPN و آی‌پی ثابت با پروتکل‌های مختلف روی TCP و UDP. تسلط بر مفاهیم Network+: ‏TCP/IP، DNS، DHCP، زیرشبکه‌بندی، مبانی مسیریابی و سوئیچینگ، پورت‌ها و پروتکل‌ها. استقرار سرور لینوکسی با Docker، Nginx و Cloudflare.
-
+بک‌اند Python, Django, REST APIs, PostgreSQL, Redis, Celery
+فرانت‌اند React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS
+هوش مصنوعی و داده LLM APIs, pgvector, pandas, NumPy, scikit-learn
+استقرار و آزمون Linux, Docker Compose, Nginx, GitHub Actions, pytest, Playwright
 تحصیلات
 کارشناسی مهندسی کامپیوتر — دانشگاه علم و صنعت ایران
 ۲۰۲۳ تا ۲۰۲۸ (پیش‌بینی‌شده) | معدل ۱۸٫۷۹ از ۲۰
-احتمال و آمار ۲۰/۲۰ | ریاضی عمومی ۱: ۱۹٫۵/۲۰ | مبانی برنامه‌نویسی ۱۹/۲۰ | ساختمان داده و الگوریتم‌ها ۱۸٫۵/۲۰
-
-کاربرد تکنولوژی‌ها در پروژه‌ها
-پیدا — Python, Django, PostgreSQL, pgvector, Celery, Redis, LLM APIs, Pydantic, NumPy, Telethon, instagrapi, Gunicorn, Docker Compose, pytest, twitter-cli, Telegram Bot API, Fernet, WhiteNoise, Ruff, Docker, Psycopg, Pillow, Django Templates, HTML, CSS, JavaScript, GitHub Actions, pytest-django, pytest-asyncio, Pydantic Settings, curl_cffi, Segno, asyncio, Celery Beat, REST APIs, RAG, python-socks, Xray, python-dotenv, Django ORM
-بیگ‌ریپورت — Python, Django, PostgreSQL, Gunicorn, OpenPyXL, jdatetime, LLM APIs, JavaScript, Psycopg, Pillow, Django Templates, HTML, CSS, python-decouple, REST APIs, Requests, Django ORM
-کافه سی‌آر‌ام — Python, Django, Django REST Framework, PostgreSQL, Geopy, LLM APIs, Gunicorn, Nginx, Docker Compose, ESC/POS, Certbot, pandas, OpenPyXL, scikit-learn, Matplotlib, Docker, Psycopg, Pillow, Django Templates, HTML, CSS, JavaScript, REST APIs, jdatetime, KMeans, PCA, StandardScaler, RFM, QR codes, SMS API, Django ORM
-مستر آموزش — Python, Django, PostgreSQL, Redis, Gunicorn, Docker Compose, JavaScript, Bale Pay, SQLite, Docker, Psycopg, Django Templates, HTML, CSS, Webhooks, CSV, Django ORM
-آکادمی پایدار — React, TypeScript, Vite, Tailwind CSS, Canvas API, Lucide, Oxlint, GitHub Actions, HTML, CSS, Node.js, npm
-مؤسسه حقوقی جعفر ایزدی — Python, Django, SQLite, Pillow, jdatetime, Gunicorn, HTML, CSS, JavaScript, Technical SEO, JSON-LD, Django Templates, Django Forms, JSON API, Django ORM
-آکادمی پایه — Python, Django, Django REST Framework, PostgreSQL, Redis, JWT, Gunicorn, Docker Compose, JavaScript, Telegram Bot API, Cron, django-cors-headers, SMS / OTP, Docker, Psycopg, Pillow, Django Templates, HTML, CSS, python-dotenv, REST APIs, Requests, SimpleJWT, Django ORM
-ای‌تو‌زد — React, TypeScript, Vite, Tailwind CSS, Three.js, Lucide, WebGL, HTML, CSS, Node.js, npm, Canvas API
-داشبورد بازار — JavaScript, HTML, CSS, Cloudflare Workers, Cloudflare R2, Node.js, Hyperliquid API, TradeXYZ, SQLite, React, Wrangler, Docker, Docker Compose, REST APIs
-فین‌ای‌آی — Python, Django, PostgreSQL, Argon2, Docker Compose, django-ratelimit, Docker, Psycopg, Django Templates, python-dotenv, Django ORM
-رایکا شیمی صبا — Python, Django, PostgreSQL, django-storages, Boto3, Pillow, HTML, CSS, JavaScript, CKEditor, SQLite, Psycopg, Django Templates, Django ORM
-فیزیوتراپی فردیس — Python, Django, HTML, CSS, JavaScript, PostgreSQL, Gunicorn, django-axes, Technical SEO, Psycopg, Pillow, Django Templates, python-dotenv, JSON-LD, Nginx, systemd, Linux, Bash, Django ORM
-سیستم معاملات الگوریتمی — Python, pandas, NumPy, scikit-learn, Random Forest, Matplotlib, Tkinter
-زیباساز — Python, Django, PostgreSQL, Redis, CKEditor, Pillow, JavaScript, AJAX, django-mptt, django-embed-video, WhiteNoise, SMS / OTP, Psycopg, Django Templates, python-decouple, REST APIs, Requests, Django ORM
-حلی ۸ — Dart, Flutter, WebView, Chewie, SharedPreferences, http, image_picker, file_picker, flutter_uploader, cached_network_image, audioplayers, audio_video_progress_bar, Flutter Localizations, Cupertino Icons, hexcolor
-شطرنج کنسولی — C++
-بازی فضایی — C#, .NET 8, Windows Forms, GDI+, SQLite, Microsoft.Data.Sqlite
-آزمایشگاه اتوماتا — Python, Pygame, NumPy, SciPy
-آزمون استراتژی سهام — Python, pandas, Matplotlib, Seaborn, CSV
-تایم‌وایب — React, TypeScript, Vite, Tailwind CSS, Hono, Zod, Cloudflare Workers, Cloudflare D1, PWA, Vitest, Playwright, esbuild, Telegram Mini Apps, Telegram Bot API, Web Crypto API, HTML, CSS, REST APIs, Node.js, npm, Lucide, Vazirmatn, Chromium
-موتور ری‌کستینگ — C, raylib, DDA, GNU Make, GCC, OpenGL, X11
-https://mtaham84.github.io/My_Resume/portfolio.html?lang=fa
+۲۰ / ۲۰احتمال و آمار
+۱۹٫۵ / ۲۰ریاضی عمومی ۱
+۱۹ / ۲۰مبانی برنامه‌نویسی
+۱۸٫۵ / ۲۰ساختمان داده و الگوریتم‌ها
+پروژه‌های منتخب
+بیگ‌ریپورت   · مدیریت پذیرش
+پروندهٔ مشترک پذیرش را برای ۴ نقش فروش، مشاور، پذیرش و مدیر طراحی کردم. با تراکنش‌های دیتابیس از رزرو هم‌زمان یک نوبت جلوگیری کردم و پیگیری اقساط معوق را به پنل افزودم.
+Django · PostgreSQL · JavaScript · OpenPyXL · bigreport.ir
+پیدا   · کشف مشتری · نسخه اولیه
+نسخهٔ اولیه‌ای ساختم که محتوای عمومی ایکس، اینستاگرام و تلگرام را تحلیل می‌کند، درخواست خرید را با محصولات تطبیق می‌دهد و پیش‌نویس پاسخ را برای بررسی فروشنده آماده می‌کند.
+Python · Django · pgvector · Celery · Redis · LLM APIs · ebi852.ir
+کافه سی‌آر‌ام   · مدیریت رستوران · پایان میزبانی
+سفارش میز با کد QR را به تابلوی آشپزخانه و چاپ رسید متصل کردم. برای تحلیل عملکرد کافه‌ها و گیم‌نت‌ها، اسکریپتی جداگانه برای خوشه‌بندی بر اساس داده‌های بازهٔ ۹۰روزه نوشتم.
+Django · PostgreSQL · pandas · scikit-learn
+مستر آموزش   · سامانهٔ آموزش آنلاین
+ثبت‌نام و دسترسی به درس‌ها را برای ۴ نقش دانش‌آموز، معلم، مشاور و مدیر پیاده کردم. برنامه‌ریز مطالعه را بر اساس پایه، رشتهٔ هدف و زمان هفتگی دانش‌آموز ساختم.
+Django · PostgreSQL · Docker · Gunicorn · mramouzesh.com
+مؤسسه حقوقی جعفر ایزدی   · خدمات حقوقی
+برای جعفر ایزدی، مشاور حقوقی دات‌وان. رزرو مشاوره، پیگیری پرونده با کد رهگیری و پنل وکیل را پیاده کردم. برای معرفی خدمات حقوقی و جست‌وجوی محلی در تهران و بوشهر ۷ صفحهٔ فرود ساختم.
+Django · SQLite · JavaScript · JSON-LD · izadilawyer.ir
+تایم‌وایب   · نسخهٔ آزمایشی دانشجویی
+برای یافتن هم‌مسیر و برنامه‌ریزی فعالیت گروهی دانشجویان، وب‌اپی با قابلیت مسیریابی بین ۱۴۸ ایستگاه متروی تهران و کرج ساختم.
+React · TypeScript · Hono · Cloudflare D1
+هر ۲۱ پروژه و جزئیات فنی · mtaham84.github.io/My_Resume/portfolio.html
+https://mtaham84.github.io/My_Resume/?lang=fa
+https://www.linkedin.com/in/taha-mousavi-875988193/

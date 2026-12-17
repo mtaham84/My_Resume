@@ -1,149 +1,46 @@
-TAHA MOUSAVI
+Taha Mousavi
 Full-Stack & AI Software Engineer
-mtaha2005b@gmail.com | github.com/mtaham84 | linkedin.com/in/taha-mousavi-875988193
-mtaham84.github.io/My_Resume/
-
-PROFESSIONAL SUMMARY
-Computer engineering student and software engineer building production Python/Django backends and LLM-powered business automation. Experience across relational data modelling, REST APIs, asynchronous processing, agentic AI workflows and containerised deployment. Currently deepening work in machine learning, deep learning and reinforcement learning.
-
-ENGINEERING EXPERIENCE
-
-Software Engineer — Client Projects
-- Build and ship production CRM, ERP, restaurant and education systems covering financial workflows, role-based access control, scheduling and operational reporting.
-- Design REST APIs and relational models, run asynchronous jobs, and deploy with Docker, PostgreSQL, Redis, Linux and Nginx.
-
-Product Engineering — Peyda (MVP development)
-September 2026 – Present
-- Developing an MVP for multi-tenant social lead discovery: LLM intent qualification and semantic catalog matching with pgvector.
-- Built seller-reviewed AI response drafts with per-message inference-cost monitoring.
-
-Teaching Assistant — Iran University of Science and Technology
-Fundamentals of Programming | 2024 – Present
-- Support students with Python exercises, debugging and laboratory sessions.
-
-TECHNICAL SKILLS
-Languages: Python, SQL, JavaScript, TypeScript, C, C++, HTML/CSS
-Backend: Django, Django REST Framework, Celery, Redis, REST APIs, RBAC
-AI / ML: LLM integration, agentic workflows, RAG, pgvector, scikit-learn, pandas, NumPy; currently working on ML, DL and RL
-Data & DevOps: PostgreSQL, ACID transactions, indexing, Docker, Docker Compose, Linux, Nginx, Git, CI/CD, GitHub Actions, pytest
-Networking: VPN, static IP, TCP/UDP protocols, Network+ concepts
-Frontend (project-based): React, Vite, Tailwind CSS, Three.js, Cloudflare Workers/R2
-
-SELECTED PROJECTS (featured)
-
-★ FEATURED — BigReport — Admissions CRM & Financial ERP
-Production client system | Django, PostgreSQL, LLM analytics | https://bigreport.ir
-- Multi-stage sales pipeline with RBAC and transaction-safe scheduling; database locks prevent overlapping bookings.
-- Payment ledger and installments, overdue-debt monitoring, consultant KPIs, Excel exports and Luna AI funnel analytics.
-
-★ FEATURED — Peyda — Agentic AI Customer Discovery
-MVP | Django, PostgreSQL / pgvector, async workers, Docker
-- Intent-scoring pipeline for public social content, combining LLM reasoning with cosine-similarity catalog matching.
-- Tenant isolation, seller-reviewed AI response drafts and per-message token/cost tracking.
-
-★ FEATURED — CafeCRM — Restaurant & Cafe Management
-Was in production | AI-assisted restaurant operations | coffecrm.ir — Hosting period ended — no longer live
-- Conversational menu recommendations, QR table ordering, kitchen Kanban, thermal receipts and A5 invoice workflows.
-- Menu profitability analytics, RFM customer segmentation, loyalty SMS and staff payroll workflows.
-
-★ FEATURED — Mr Amouzesh — Learning Management System
-Production | Django, PostgreSQL, Redis, Docker | https://mramouzesh.com
-- Guided learning Pathfinder, multi-role portals, dynamic course catalog, lessons and handouts.
-- Staff lead management, browser dialing, CSV export and containerised deployment with backups.
-
-
-MORE PROJECTS
-
-Self-Adaptive ML Trading System — Technical Project
-Random Forest · Feature engineering · Backtesting | https://github.com/mtaham84/Algorithmic_AI_and_covid_analays
-Random Forest with 150 trees and depth 10 predicts next-day direction from RSI, MACD, returns and volatility features, with retraining every 3–5 trading days and chronological backtesting under changing market conditions. Built 20+ engineered features, ATR-based risk controls and a Tkinter analytics interface.
-
-Paydar — Business & Academy Website
-React · TypeScript · Vite · Tailwind CSS · Canvas | https://academypaydar.com
-Component-based Persian website for business consulting and academy programs, with service and cooperation-model selection, consultation sections, persistent light/dark and business themes, and canvas-based theme transitions with reduced-motion handling.
-
-Izadi Law Firm — izadilawyer.ir
-Jafar Izadi, attorney and legal advisor to Dot One, has also advised Bank Sepah and Iran Zamin Bank.
-Python · Django · HTML/CSS · JavaScript · Technical SEO
-Database-driven legal practice pages and course catalog, consultation booking, preliminary case evaluation with tracking codes, contact APIs and a dedicated lawyer panel, with location- and service-specific landing pages, sitemap.xml, robots.txt and llms.txt.
-
-Paye Academy — Educational Consulting Platform
-Django · DRF · PostgreSQL · Redis · JWT · Docker | https://paye.academy
-Student and consultant workflows with consultant applications, review states, consultation plans and study-report scheduling; a daily reporting command queues completed study sessions and records each timer once, on a Django REST backend with container configuration.
-
-A–Z — Agentic Solutions & Digital Marketing Website
-React · TypeScript · Vite · Tailwind CSS · Three.js | https://a-z.business/
-Interactive marketing site with brand film, a Three.js 3D Rubik's-cube component, visual attract-to-AI-to-ERP workflow, agentic/ERP simulator, ROI and CAC/LTV calculator and consultation modal.
-
-Market Signals — Multi-Asset Research Dashboard
-JavaScript · Cloudflare Workers · R2 · REST APIs · Time-series analysis
-Research dashboard for BTC, ETH, gold, silver, copper and WTI across multiple timeframes; Worker APIs retrieve Hyperliquid/TradeXYZ candles and run strategy ensembles, backtests and paper-trade tracking, persisting records in R2.
-
-FinAI — Personal Financial OS (MVP Foundation)
-Python · Django · PostgreSQL · Argon2 · Docker
-Django foundation with financial account, asset, liability and goal models, deterministic net-worth and investable-capital calculations, expense analytics, tested financial logic, provider interfaces and AI tool wrappers.
-
-Additional Web & Engineering Projects
-Rayka Shimi Saba: responsive cosmetics brand website (raykashimisaba.com (Hosting period ended — no longer live)). Physio Fardis: healthcare website with technical/local SEO (physio-fardis.ir (Hosting period ended — no longer live)). Also a full-stack e-commerce project, the Helli8 learning platform and a C raycasting engine (Raylib).
-
-
-ENGINEERING & UNIVERSITY PROJECTS
-
-Chess — C++ Console Game
-C++ | https://github.com/mtaham84/Chess
-Two-player console chess in C++: full piece-movement validation, turn handling, capture scoring and game-end detection on an 8×8 board.
-
-Space Shooter — Advanced Programming Final
-C#, .NET 8, Windows Forms, GDI+, SQLite | https://github.com/mtaham84/AP_Final
-2D arcade space shooter in C# / .NET 8 with Windows Forms and GDI+ rendering: 10 escalating waves, four enemy types, power-ups, an in-game shop and persistent SQLite storage for coins, high score and items. Object-oriented architecture with Factory and Observer patterns.
-
-Theory of Languages & Automata — Turing Machines and Cellular Automata
-Python, NumPy, SciPy, Pygame | https://github.com/mtaham84/TLA_Project
-IUST Theory of Languages & Automata course project in Python: a Turing machine simulator with bidirectional tape, unary addition/multiplication and Busy Beaver exploration, plus Conway's Game of Life and Langton's Ant cellular automata with Pygame viewers and logic gates built inside Game of Life.
-
-Stock Backtester — First Financial Data Project
-Python, pandas, Matplotlib, Seaborn | https://github.com/mtaham84/startML_Pandas
-First financial data-analysis project: a stock backtester in Python with pandas, Matplotlib and Seaborn — RSI and moving-average signals, moving-average period optimisation (40–150), win-rate and capital tracking with compounding, and charts.
-
-TimeVibe — Student Commute & Activity Pilot
-React, TypeScript, Hono, Cloudflare D1, Vitest, Playwright
-Limited pilot web app for verified IUST students: student discovery, shared commutes with 148-station Tehran/Karaj metro routing and group activities, with verified accounts, member chat, moderation and PWA install. TypeScript/Vite front-end deployed on Cloudflare, with Playwright tests.
-
-C RayCaster Engine (Raylib)
-C, raylib, GCC, Make | https://github.com/mtaham84/My-Raycaster-Launch
-A C graphics project using Raylib, with DDA raycasting, a 2D grid rendered into a 3D view, a real-time map editor, minimap and map save/load.
-
-CURRENTLY EXPLORING
-Machine Learning (ML), Deep Learning (DL) and Reinforcement Learning (RL): actively studying and building with ML, DL and RL methods, extending classical-ML and LLM/agentic-AI work toward model training, neural networks and sequential decision-making.
-
-NETWORKING & INFRASTRUCTURE
-Hands-on experience building VPN and static-IP setups, running multiple protocols over TCP and UDP. Strong grasp of Network+ concepts: TCP/IP, DNS, DHCP, subnetting, routing/switching fundamentals, ports and protocols. Linux server deployment with Docker, Nginx and Cloudflare.
-
-EDUCATION
++98 936 131 2432  WhatsApp  mtaha2005b@gmail.com  github.com/mtaham84  linkedin.com/in/taha-mousavi-875988193  mtaham84.github.io/My_Resume/
+Profile
+I build full-stack web applications, from interface design and backend development to testing and deployment. I’ve automated recurring reports and used language models to identify buying requests in customer conversations.
+Experience
+Full-stack developer · Client projects
+Built booking, billing and reporting tools for education, hospitality and legal services. Designed relational data models and web APIs and deployed applications on Linux.
+Product developer · Peyda MVP · Sep 2026 – present
+Developing a customer discovery workflow with background workers, semantic catalog search and per-message cost estimates. Sellers review suggested replies before sending.
+Teaching assistant · IUST · 2024 – present
+Help students solve Python exercises and debug programs in the Fundamentals of Programming lab.
+Technical skills
+Backend Python, Django, REST APIs, PostgreSQL, Redis, Celery
+Frontend React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS
+AI and data LLM APIs, pgvector, pandas, NumPy, scikit-learn
+Deployment and testing Linux, Docker Compose, Nginx, GitHub Actions, pytest, Playwright
+Education
 B.Sc. Computer Engineering — Iran University of Science and Technology
 2023 – 2028 (expected) | GPA 18.79 / 20
-Probability & Statistics 20/20 | Calculus I 19.5/20 | Fundamentals of Programming 19/20 | Data Structures & Algorithms 18.5/20
-
-TECHNOLOGY USE IN PROJECTS
-Peyda — Python, Django, PostgreSQL, pgvector, Celery, Redis, LLM APIs, Pydantic, NumPy, Telethon, instagrapi, Gunicorn, Docker Compose, pytest, twitter-cli, Telegram Bot API, Fernet, WhiteNoise, Ruff, Docker, Psycopg, Pillow, Django Templates, HTML, CSS, JavaScript, GitHub Actions, pytest-django, pytest-asyncio, Pydantic Settings, curl_cffi, Segno, asyncio, Celery Beat, REST APIs, RAG, python-socks, Xray, python-dotenv, Django ORM
-BigReport — Python, Django, PostgreSQL, Gunicorn, OpenPyXL, jdatetime, LLM APIs, JavaScript, Psycopg, Pillow, Django Templates, HTML, CSS, python-decouple, REST APIs, Requests, Django ORM
-CafeCRM — Python, Django, Django REST Framework, PostgreSQL, Geopy, LLM APIs, Gunicorn, Nginx, Docker Compose, ESC/POS, Certbot, pandas, OpenPyXL, scikit-learn, Matplotlib, Docker, Psycopg, Pillow, Django Templates, HTML, CSS, JavaScript, REST APIs, jdatetime, KMeans, PCA, StandardScaler, RFM, QR codes, SMS API, Django ORM
-Mr Amouzesh — Python, Django, PostgreSQL, Redis, Gunicorn, Docker Compose, JavaScript, Bale Pay, SQLite, Docker, Psycopg, Django Templates, HTML, CSS, Webhooks, CSV, Django ORM
-Paydar Academy — React, TypeScript, Vite, Tailwind CSS, Canvas API, Lucide, Oxlint, GitHub Actions, HTML, CSS, Node.js, npm
-Izadi Law Firm — Python, Django, SQLite, Pillow, jdatetime, Gunicorn, HTML, CSS, JavaScript, Technical SEO, JSON-LD, Django Templates, Django Forms, JSON API, Django ORM
-Paye Academy — Python, Django, Django REST Framework, PostgreSQL, Redis, JWT, Gunicorn, Docker Compose, JavaScript, Telegram Bot API, Cron, django-cors-headers, SMS / OTP, Docker, Psycopg, Pillow, Django Templates, HTML, CSS, python-dotenv, REST APIs, Requests, SimpleJWT, Django ORM
-A–Z — React, TypeScript, Vite, Tailwind CSS, Three.js, Lucide, WebGL, HTML, CSS, Node.js, npm, Canvas API
-Market Signals — JavaScript, HTML, CSS, Cloudflare Workers, Cloudflare R2, Node.js, Hyperliquid API, TradeXYZ, SQLite, React, Wrangler, Docker, Docker Compose, REST APIs
-FinAI — Python, Django, PostgreSQL, Argon2, Docker Compose, django-ratelimit, Docker, Psycopg, Django Templates, python-dotenv, Django ORM
-Rayka Shimi Saba — Python, Django, PostgreSQL, django-storages, Boto3, Pillow, HTML, CSS, JavaScript, CKEditor, SQLite, Psycopg, Django Templates, Django ORM
-Physio Fardis — Python, Django, HTML, CSS, JavaScript, PostgreSQL, Gunicorn, django-axes, Technical SEO, Psycopg, Pillow, Django Templates, python-dotenv, JSON-LD, Nginx, systemd, Linux, Bash, Django ORM
-ML Trading System — Python, pandas, NumPy, scikit-learn, Random Forest, Matplotlib, Tkinter
-Zibasaz — Python, Django, PostgreSQL, Redis, CKEditor, Pillow, JavaScript, AJAX, django-mptt, django-embed-video, WhiteNoise, SMS / OTP, Psycopg, Django Templates, python-decouple, REST APIs, Requests, Django ORM
-Helli8 — Dart, Flutter, WebView, Chewie, SharedPreferences, http, image_picker, file_picker, flutter_uploader, cached_network_image, audioplayers, audio_video_progress_bar, Flutter Localizations, Cupertino Icons, hexcolor
-Console Chess — C++
-Space Shooter — C#, .NET 8, Windows Forms, GDI+, SQLite, Microsoft.Data.Sqlite
-Automata Lab — Python, Pygame, NumPy, SciPy
-Stock Backtester — Python, pandas, Matplotlib, Seaborn, CSV
-TimeVibe — React, TypeScript, Vite, Tailwind CSS, Hono, Zod, Cloudflare Workers, Cloudflare D1, PWA, Vitest, Playwright, esbuild, Telegram Mini Apps, Telegram Bot API, Web Crypto API, HTML, CSS, REST APIs, Node.js, npm, Lucide, Vazirmatn, Chromium
-RayCaster — C, raylib, DDA, GNU Make, GCC, OpenGL, X11
-https://mtaham84.github.io/My_Resume/portfolio.html?lang=en
+20 / 20Probability & Statistics
+19.5 / 20Calculus I
+19 / 20Fundamentals of Programming
+18.5 / 20Data Structures & Algorithms
+Selected projects
+BigReport   · Admissions CRM
+Built a shared admissions record for four staff roles covering sales, advising, enrollment and management. Used database transactions to prevent double booking and tracked outstanding installments.
+Django · PostgreSQL · JavaScript · OpenPyXL · bigreport.ir
+Peyda   · Customer discovery · MVP
+Built an MVP that analyzes public posts from X, Instagram and Telegram. It matches buying requests to products and drafts replies for sellers to review.
+Python · Django · pgvector · Celery · Redis · LLM APIs · ebi852.ir
+CafeCRM   · Restaurant operations · Archived
+Connected QR table orders to the kitchen board and receipt printer. Built a separate analysis script that groups venues by activity using metrics from a 90-day window.
+Django · PostgreSQL · pandas · scikit-learn
+Mr Amouzesh   · Learning platform
+Built course enrollment and lesson access for four user roles. Created a study planner that uses grade level, target major and weekly study hours.
+Django · PostgreSQL · Docker · Gunicorn · mramouzesh.com
+Izadi Law Firm   · Legal services
+For Jafar Izadi, legal advisor to Dot One. Built consultation booking, case tracking and a lawyer dashboard. Added seven landing pages for legal services and local searches in Tehran and Bushehr.
+Django · SQLite · JavaScript · JSON-LD · izadilawyer.ir
+TimeVibe   · Student pilot
+Built a student app for finding travel companions and organizing group activities. Metro routing covers 148 stations across Tehran and Karaj.
+React · TypeScript · Hono · Cloudflare D1
+All 21 projects and implementation details · mtaham84.github.io/My_Resume/portfolio.html
+https://mtaham84.github.io/My_Resume/?lang=en
+https://www.linkedin.com/in/taha-mousavi-875988193/
