@@ -1,46 +1,30 @@
 Taha Mousavi
 Full-Stack & AI Software Engineer
-+98 936 131 2432  WhatsApp  mtaha2005b@gmail.com  github.com/mtaham84  linkedin.com/in/taha-mousavi-875988193  mtaham84.github.io/My_Resume/
-Profile
-I build full-stack web applications, from interface design and backend development to testing and deployment. I’ve automated recurring reports and used language models to identify buying requests in customer conversations.
-Experience
-Full-stack developer · Client projects
-Built booking, billing and reporting tools for education, hospitality and legal services. Designed relational data models and web APIs and deployed applications on Linux.
-Product developer · Peyda MVP · Sep 2026 – present
-Developing a customer discovery workflow with background workers, semantic catalog search and per-message cost estimates. Sellers review suggested replies before sending.
-Teaching assistant · IUST · 2024 – present
-Help students solve Python exercises and debug programs in the Fundamentals of Programming lab.
++98 936 131 2432  WhatsApp  mtaha2005b@gmail.com  github.com/mtaham84  LinkedIn  Portfolio
+I build and deploy full-stack applications for education, hospitality and legal services. I automate reporting and use language models and semantic search to match customer requests to products.
+Professional experience · Full-stack development
+BigReport · Admissions CRM    bigreport.ir
+Prevented double bookings with PostgreSQL transactions. Gave sales, advising, admissions and management teams a shared view of each applicant’s contracts, payments and overdue installments.
+Mr Amouzesh · Online learning    mramouzesh.com
+Linked each course purchase to its payment record and checked enrollment in Django before serving lessons. Built a study planner that adapts to each student’s grade, target major and weekly availability.
+CafeCRM · Restaurant operations    Archived
+Connected QR orders to the kitchen display and receipt printer so staff could prepare and bill from the same order. Deployed the Django service with Docker Compose, Gunicorn and Nginx.
+Izadi Law Firm · Legal services    izadilawyer.ir
+Built consultation booking and case tracking for Jafar Izadi, legal advisor to Dot One. Clients follow requests by tracking code while the lawyer reviews submissions in a private dashboard.
+Product development
+Peyda · AI lead discovery, MVP    Sep 2026 – present
+Moved analysis of public posts from X, Instagram and Telegram to background workers using Celery and Redis. Restricted each search to the seller’s catalog and estimated inference cost per message.
+Used a language model to identify purchase intent and pgvector to find relevant products even when wording differed. Sellers review the source message and suggested reply before sending.
+TimeVibe · Student pilot
+Built trip discovery and group activity screens in React and TypeScript, backed by Hono and Cloudflare D1. Metro routing covers 148 stations in Tehran and Karaj.
 Technical skills
-Backend Python, Django, REST APIs, PostgreSQL, Redis, Celery
+Backend and AI Python, Django, REST APIs, PostgreSQL, Redis, Celery, LLM APIs, pgvector
 Frontend React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS
-AI and data LLM APIs, pgvector, pandas, NumPy, scikit-learn
-Deployment and testing Linux, Docker Compose, Nginx, GitHub Actions, pytest, Playwright
-Education
-B.Sc. Computer Engineering — Iran University of Science and Technology
-2023 – 2028 (expected) | GPA 18.79 / 20
-20 / 20Probability & Statistics
-19.5 / 20Calculus I
-19 / 20Fundamentals of Programming
-18.5 / 20Data Structures & Algorithms
-Selected projects
-BigReport   · Admissions CRM
-Built a shared admissions record for four staff roles covering sales, advising, enrollment and management. Used database transactions to prevent double booking and tracked outstanding installments.
-Django · PostgreSQL · JavaScript · OpenPyXL · bigreport.ir
-Peyda   · Customer discovery · MVP
-Built an MVP that analyzes public posts from X, Instagram and Telegram. It matches buying requests to products and drafts replies for sellers to review.
-Python · Django · pgvector · Celery · Redis · LLM APIs · ebi852.ir
-CafeCRM   · Restaurant operations · Archived
-Connected QR table orders to the kitchen board and receipt printer. Built a separate analysis script that groups venues by activity using metrics from a 90-day window.
-Django · PostgreSQL · pandas · scikit-learn
-Mr Amouzesh   · Learning platform
-Built course enrollment and lesson access for four user roles. Created a study planner that uses grade level, target major and weekly study hours.
-Django · PostgreSQL · Docker · Gunicorn · mramouzesh.com
-Izadi Law Firm   · Legal services
-For Jafar Izadi, legal advisor to Dot One. Built consultation booking, case tracking and a lawyer dashboard. Added seven landing pages for legal services and local searches in Tehran and Bushehr.
-Django · SQLite · JavaScript · JSON-LD · izadilawyer.ir
-TimeVibe   · Student pilot
-Built a student app for finding travel companions and organizing group activities. Metro routing covers 148 stations across Tehran and Karaj.
-React · TypeScript · Hono · Cloudflare D1
-All 21 projects and implementation details · mtaham84.github.io/My_Resume/portfolio.html
-https://mtaham84.github.io/My_Resume/?lang=en
+DevOps and testing Linux, Docker Compose, Nginx, GitHub Actions, pytest, Playwright
+Education and teaching
+Iran University of Science and Technology   GPA 18.79 / 20
+B.Sc. in Computer Engineering · Expected 2028
+Teaching assistant · Fundamentals of Programming   2024 – present
+Guide students through Python lab exercises, helping them trace errors and test their solutions.
+https://mtaham84.github.io/My_Resume/portfolio.html?lang=en
 https://www.linkedin.com/in/taha-mousavi-875988193/
