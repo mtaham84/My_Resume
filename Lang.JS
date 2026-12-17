@@ -325,6 +325,9 @@
     }
 
 
+    document.addEventListener('click', event => {
+      if (navList.classList.contains('is-open') && !hamburger.contains(event.target) && !navList.contains(event.target)) hamburger.click();
+    });
     hamburger.addEventListener(
       "click",
       function () {
