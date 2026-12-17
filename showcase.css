@@ -199,7 +199,7 @@ summary bdi{padding-inline-start:6px}
 
 /* Shared site framing */
 @media screen{
-.navbar{inset-block-start:10px;margin-block:14px 12px;min-height:68px;padding:10px 14px 10px 18px;gap:14px;border:1px solid #30404f;border-radius:19px;background:linear-gradient(110deg,#172631f7,#111a28f5 52%,#151d2ef7);box-shadow:0 10px 28px #0407103d,inset 0 1px #ffffff08;backdrop-filter:blur(18px)}
+.navbar{inset-block-start:10px;margin-block:14px 12px;min-height:68px;padding:10px 14px 10px 18px;gap:14px;border:1px solid #30404f;border-radius:999px;background:linear-gradient(110deg,#172631f7,#111a28f5 52%,#151d2ef7);box-shadow:0 10px 28px #0407103d,inset 0 1px #ffffff08;backdrop-filter:blur(18px)}
 .site .brand{display:inline-flex;align-items:center;direction:inherit;gap:10px;color:#f4f9ff;letter-spacing:-.4px;font-size:18px;white-space:nowrap;font-weight:750;margin:0;margin-inline-end:auto}
 html[dir=rtl] .brand{letter-spacing:0}
 
@@ -246,7 +246,7 @@ html[dir=rtl] .talk svg{transform:scaleX(-1)}
 .foot-links{grid-area:2 / 1 / 3 / -1;display:flex;flex-wrap:wrap;gap:8px 22px;padding:0;border:none}
 }
 @media(max-width:620px){
-.navbar{inset-block-start:6px;width:95%;margin-block:8px;min-height:58px;gap:6px;padding:8px;border-radius:16px}
+.navbar{inset-block-start:6px;width:95%;margin-block:8px;min-height:58px;gap:6px;padding:8px;border-radius:999px}
 .navbar .brand{gap:7px;font-size:15px}
 
 .navbar .lang-toggle button{padding:5px 7px;font-size:12px;min-height:30px}
@@ -288,7 +288,23 @@ html[dir=rtl] .talk svg{transform:scaleX(-1)}
     background:var(--glass);border:var(--edge);border-radius:23px;box-shadow:var(--reflection);
     -webkit-backdrop-filter:blur(23px) saturate(140%);backdrop-filter:blur(23px) saturate(140%);
   }
-  .navbar{background:linear-gradient(125deg,#ffffff10,transparent 38%),rgb(10 20 37 / .82);border:var(--edge);box-shadow:var(--reflection);-webkit-backdrop-filter:blur(24px) saturate(145%);backdrop-filter:blur(24px) saturate(145%)}
+  .navbar{
+    --nav-tint:rgb(15 30 53 / 58%);
+    --nav-glint:#ffffff30;
+    --nav-rim:#ceefff5c;
+    --nav-shadow:#020a1e47;
+    background:#13233b;
+    border:1px solid var(--nav-rim);
+    box-shadow:inset 0 1px 0 #ffffff54,inset 0 -1px 1px #c8edff21,0 8px 24px var(--nav-shadow);
+  }
+  .navbar :is(.hamburger,.lang-toggle,button,.cv-link),.navbar ul a{border-radius:999px}
+  @supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+    .site .navbar{
+      background:linear-gradient(165deg,var(--nav-glint),transparent 35%,#89dfff0c 75%,#ffffff17),var(--nav-tint);
+      -webkit-backdrop-filter:blur(28px) saturate(175%);
+      backdrop-filter:blur(28px) saturate(175%);
+    }
+  }
   .navbar ul.is-open{background-color:#0c192cf5}
   .site .row{padding:19px 23px;margin-block:12px}
   .site .grade,.site .project-image-card{border-radius:16px;padding:14px}
@@ -333,7 +349,14 @@ html[dir=rtl] .talk svg{transform:scaleX(-1)}
       radial-gradient(ellipse 54% 52% at 75% 108%,#d5c7faaf,transparent 90%),
       linear-gradient(150deg,#f8fbff,#e8f1fb);
   }
-  .site .navbar{background:rgb(255 255 255 / .83)}
+  .navbar{
+    --nav-tint:rgb(245 251 255 / 57%);
+    --nav-glint:#ffffffde;
+    --nav-rim:#ffffffed;
+    --nav-shadow:#284e7e26;
+    background:#f3f8ff;
+    box-shadow:inset 0 1px 1px white,0 0 0 1px #28578322,0 8px 24px var(--nav-shadow);
+  }
   .site .navbar ul.is-open{background:#f9fcff}
   .site .brand,.client p,.site .technology dt,.navbar .hamburger{color:var(--ink)}
   .navbar .lang-toggle,.navbar .hamburger{background:#e7eef7;border-color:#294c702b}
