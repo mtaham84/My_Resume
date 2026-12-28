@@ -478,6 +478,7 @@
       const catalog = document.querySelector('.catalog');
       const toggle = document.querySelector('#catalog-toggle');
       const rows = [...document.querySelectorAll('.lookup')];
+      const groups = [...document.querySelectorAll('.catalog-group')];
       const total = rows.length;
       const normalize = s => s.toLowerCase().replace(/[يى]/g,'ی').replace(/ك/g,'ک').replace(/[\s\u200c_-]/g,'');
       const keys = rows.map(row => normalize(row.querySelector('summary').textContent + ' ' +
@@ -506,7 +507,14 @@
         if (catalog) catalog.classList.toggle('is-searching', q.length > 0);
         if (toggle) toggle.hidden = q.length > 0;
         rows.forEach((row,i) => row.hidden = !keys[i].includes(q));
-        document.querySelector('output').textContent = rows.filter(row => !row.hidden).length;
+        groups.forEach(group => {
+          const count = [...group.querySelectorAll('.lookup')].filter(row => !row.hidden).length;
+          group.hidden = count === 0;
+          const badge = group.querySelector('.catalog-group-count');
+          if (badge) badge.textContent = count;
+        });
+        const output = field.closest('.search')?.querySelector('output');
+        if (output) output.textContent = rows.filter(row => !row.hidden).length;
       });
     }
     const menu = document.querySelector('.hamburger');
