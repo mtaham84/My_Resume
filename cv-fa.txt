@@ -17,10 +17,13 @@
 برای تشخیص قصد خرید از مدل زبانی و برای تطبیق معنایی درخواست با کالا از pgvector استفاده کردم. فروشنده پیش از ارسال پاسخ پیشنهادی، آن را کنار پیام اصلی بررسی می‌کند.
 تایم‌وایب · نسخهٔ آزمایشی دانشجویی
 رابط کاربری جست‌وجوی هم‌مسیر و برنامه‌ریزی گروهی را با React و TypeScript ساختم. برای بک‌اند از Hono و Cloudflare D1 استفاده کردم. مسیریابی مترو ۱۴۸ ایستگاه تهران و کرج را پوشش می‌دهد.
+زیرساخت تونل و VPN چندمسیره   از ۲۰۲۵
+برای حفظ اتصال پایدار و کم‌تاخیر در شرایط محدودیت شبکه، رله چندپروتکلی (VLESS-Reality، Shadowsocks، VMess-WS و Backhaul) ساختم. تفکیک استخرهای IPv4 با WireGuard/WARP، بهینه‌سازی BBR، فیل‌اور با سقف حجمی iptables و ریلود زنده قوانین از طریق gRPC را پیاده‌سازی کردم.
 مهارت‌های فنی
 بک‌اند و هوش مصنوعی Python, Django, REST APIs, PostgreSQL, Redis, Celery, LLM APIs, pgvector
 فرانت‌اند React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS
 استقرار و آزمون Linux, Docker Compose, Nginx, GitHub Actions, pytest, Playwright
+شبکه و لینوکس Xray-core, VLESS-Reality, Shadowsocks, VMess-WS, WireGuard/WARP, Backhaul, iptables, TCP/BBR, systemd, DNS/SNI routing
 تحصیلات و تدریس
 دانشگاه علم و صنعت ایران   معدل ۱۸٫۷۹ از ۲۰
 کارشناسی مهندسی کامپیوتر · زمان پیش‌بینی‌شده برای پایان تحصیل ۲۰۲۸
