@@ -475,37 +475,13 @@
     if (status && new URLSearchParams(location.search).get('submitted') === '1') status.hidden = false;
     const field = document.querySelector('#filter');
     if (field) {
-      const catalog = document.querySelector('.catalog');
-      const toggle = document.querySelector('#catalog-toggle');
       const rows = [...document.querySelectorAll('.lookup')];
       const groups = [...document.querySelectorAll('.catalog-group')];
-      const total = rows.length;
       const normalize = s => s.toLowerCase().replace(/[يى]/g,'ی').replace(/ك/g,'ک').replace(/[\s\u200c_-]/g,'');
       const keys = rows.map(row => normalize(row.querySelector('summary').textContent + ' ' +
         [...row.querySelectorAll('[data-en]')].map(el => el.dataset.en + ' ' + el.dataset.fa).join(' ')));
-      const updateToggleLabel = () => {
-        if (!toggle || !catalog) return;
-        const expanded = catalog.classList.contains('is-expanded');
-        toggle.setAttribute('aria-expanded', String(expanded));
-        const sp = toggle.querySelector('span');
-        if (!sp) return;
-        sp.setAttribute('data-en', expanded ? 'Show fewer' : `Show all ${total} technologies`);
-        sp.setAttribute('data-fa', expanded ? 'بستن موارد بیشتر' : `مشاهده همه ${total.toLocaleString('fa-IR')} فناوری`);
-        sp.textContent = (window.__currentLanguage === 'fa' || document.documentElement.lang === 'fa')
-          ? sp.getAttribute('data-fa')
-          : sp.getAttribute('data-en');
-      };
-      if (toggle && catalog) {
-        updateToggleLabel();
-        toggle.addEventListener('click', () => {
-          catalog.classList.toggle('is-expanded');
-          updateToggleLabel();
-        });
-      }
       field.addEventListener('input', () => {
         const q = normalize(field.value);
-        if (catalog) catalog.classList.toggle('is-searching', q.length > 0);
-        if (toggle) toggle.hidden = q.length > 0;
         rows.forEach((row,i) => row.hidden = !keys[i].includes(q));
         groups.forEach(group => {
           const count = [...group.querySelectorAll('.lookup')].filter(row => !row.hidden).length;
