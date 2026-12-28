@@ -396,3 +396,13 @@ html[dir=rtl] .talk svg{transform:scaleX(-1)}
 }
 
 .brand .signature{display:block;flex:none;width:74px;height:auto}footer .signature{width:88px}@media(max-width:620px){.navbar .signature{width:62px}}
+
+/* Grouped technology catalogue: keep the established card design and responsive spacing. */
+#tech-in-practice .catalog{display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+#tech-in-practice .catalog-group{min-width:0}
+#tech-in-practice .catalog-group-heading{display:flex;align-items:center;gap:10px;justify-content:space-between;font-size:clamp(17px,2vw,21px);margin:0 0 9px;letter-spacing:normal;color:var(--ink)}
+#tech-in-practice .catalog-group-count{font-size:13px;font-weight:500;color:var(--muted);font-variant-numeric:tabular-nums}
+#tech-in-practice .catalog-group-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-items:start}
+@media(max-width:1000px){#tech-in-practice .catalog-group-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:740px){#tech-in-practice .catalog-group-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){#tech-in-practice .catalog-group-grid{grid-template-columns:minmax(0,1fr)}}
