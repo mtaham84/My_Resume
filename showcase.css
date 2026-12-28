@@ -137,7 +137,9 @@ meter::-webkit-meter-optimum-value{background:var(--accent)}
 .bio{gap:26px;padding-block:14px 36px}.bio img{width:136px;aspect-ratio:1;border-radius:50%;border:3px solid var(--line)}
 .about section>.tags{margin-bottom:18px}
 .about .search{max-width:660px;margin-block:25px 15px;padding:0 16px;border:1px solid var(--line);background:var(--surface);border-radius:12px}
-.search input{border:none;background:none}
+.search input{flex:1;width:auto;min-width:0;border:none;background:none}
+.search svg{flex-shrink:0}
+.search output{flex-shrink:0;white-space:nowrap;font-variant-numeric:tabular-nums}
 .search output,.site summary bdi{color:var(--muted);font-size:14px;font-weight:500}
 .catalog{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-items:start}
 .lookup{margin:0;padding:0;border-radius:12px}
