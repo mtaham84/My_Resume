@@ -18,12 +18,12 @@ Used a language model to identify purchase intent and pgvector to find relevant 
 TimeVibe · Student pilot
 Built trip discovery and group activity screens in React and TypeScript, backed by Hono and Cloudflare D1. Metro routing covers 148 stations in Tehran and Karaj.
 Multi-Hop VPN & Tunnel Infrastructure   2025 – present
-Built a multi-protocol relay (VLESS-Reality, Shadowsocks, VMess-WS, Backhaul) to sustain low-latency access under restrictive links. Added pure-IPv4 WireGuard/WARP pool sharding, BBR tuning, iptables byte-capped failover and live zero-downtime gRPC rule updates.
+Serves 60+ active users across 2 domestic relays, 4 protocols/transports and 6 pure-IPv4 WireGuard/WARP egress pools. Added byte-capped iptables failover, BBR tuning and 20 live gRPC routing rules with zero restarts.
 Technical skills
 Backend and AI Python, Django, REST APIs, PostgreSQL, Redis, Celery, LLM APIs, pgvector
 Frontend React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS
 DevOps and testing Linux, Docker Compose, Nginx, GitHub Actions, pytest, Playwright
-Networking and Linux Xray-core, VLESS-Reality, Shadowsocks, VMess-WS, WireGuard/WARP, Backhaul, iptables, TCP/BBR, systemd, DNS/SNI routing
+Networking and Linux Xray-core, VLESS-Reality, Shadowsocks, WireGuard/WARP, Backhaul, iptables, TCP/BBR, systemd
 Education and teaching
 Iran University of Science and Technology   GPA 18.79 / 20
 B.Sc. in Computer Engineering · Expected 2028
