@@ -24,6 +24,7 @@
 فرانت‌اند React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS
 استقرار و آزمون Linux, Docker Compose, Nginx, GitHub Actions, pytest, Playwright
 شبکه و لینوکس Xray-core, VLESS-Reality, Shadowsocks, WireGuard/WARP, Backhaul, iptables, TCP/BBR, systemd
+AI و مهارت نرم ابزارهای نوین ایجنت AI، حل مسئله، مدیریت و بازاریابی
 تحصیلات و تدریس
 دانشگاه علم و صنعت ایران   معدل ۱۸٫۷۹ از ۲۰
 کارشناسی مهندسی کامپیوتر · زمان پیش‌بینی‌شده برای پایان تحصیل ۲۰۲۸

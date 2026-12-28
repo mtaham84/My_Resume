@@ -153,6 +153,10 @@ meter::-webkit-meter-optimum-value{background:var(--accent)}
 .catalog-toggle:hover{border-color:var(--accent);color:var(--accent)}
 .catalog-toggle::after{content:"▾";font-size:13px;transition:transform .2s ease}
 .catalog-toggle[aria-expanded="true"]::after{transform:rotate(180deg)}
+.soft-callout{margin-block:14px 20px;padding:22px 24px;border:1px solid var(--line);border-inline-start:3px solid var(--accent);border-radius:16px;background:var(--surface)}
+.soft-callout h3{margin:0 0 8px;font-size:18px;color:var(--ink)}
+.soft-callout p{margin:0 0 12px;max-width:82ch;line-height:1.8}
+.soft-callout .tags{margin-top:6px}
 [hidden]{display:none!important}
 .tags a{gap:6px;font:500 14px/1.45 Inter,Arial;background:#192634;padding:7px 10px;border:1px solid #344557;border-radius:9px}
 .tags a,.tags span{max-width:100%;overflow-wrap:anywhere}
